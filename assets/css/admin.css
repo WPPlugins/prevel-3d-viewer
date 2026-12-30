@@ -1,0 +1,71 @@
+/**
+ * Prevel 3D Viewer - additions to the Prevel UI kit on our own screen.
+ */
+
+.pr3d-app .pr3d-media-control {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.pr3d-app .pr3d-media-control .pr3d-input {
+	flex: 1 1 280px;
+	min-width: 0;
+}
+
+.pr3d-app .pr3d-choice-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 10px 16px;
+}
+
+.pr3d-app .pr3d-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.pr3d-app .pr3d-search .pr3d-input {
+	flex: 0 1 320px;
+}
+
+.pr3d-app .pr3d-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+}
+
+.pr3d-app .pr3d-pagination .page-numbers {
+	padding: 4px 10px;
+	text-decoration: none;
+	border-radius: 6px;
+}
+
+.pr3d-app .pr3d-pagination .page-numbers.current {
+	font-weight: 600;
+	background: #0c0d0a;
+	color: #fff;
+}
+
+.pr3d-app .pr3d-steps {
+	margin: 0 0 12px 20px;
+	padding: 0;
+}
+
+.pr3d-app .pr3d-steps li {
+	margin-bottom: 8px;
+}
+
+.pr3d-app input[type="color"].pr3d-input {
+	width: 64px;
+	height: 40px;
+	padding: 4px;
+}
+
+/* Pro card: text link beside the button, on one line. */
+.pr3d-app .pr3d-card__foot {
+	align-items: center;
+}

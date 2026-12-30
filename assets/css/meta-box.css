@@ -1,0 +1,36 @@
+/**
+ * Prevel 3D Viewer - "3D Model" box on the editor. Native WordPress look.
+ */
+
+.pr3d-box__row {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin: 0 0 12px;
+}
+
+.pr3d-box__media {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+}
+
+.pr3d-box__media .widefat {
+	flex: 1 1 auto;
+}
+
+.pr3d-box__more summary {
+	margin-bottom: 12px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.pr3d-box__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 0 16px;
+}
+
+.pr3d-box__row--wide {
+	grid-column: 1 / -1;
+}

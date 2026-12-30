@@ -1,0 +1,877 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-29 02:12+0300\n"
+"POT-Creation-Date: 2026-12-28T23:12:38+00:00\n"
+"Project-Id-Version: Prevel 3D Viewer 1.3.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-3d-viewer\n"
+"X-Domain: prevel-3d-viewer\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: prevel-3d-viewer.php:3
+#: includes/class-pr3d-admin.php:79
+#: includes/class-pr3d-admin.php:355
+msgid "Prevel 3D Viewer"
+msgstr "Prevel 3D Viewer"
+
+#. Plugin URI of the plugin
+#: prevel-3d-viewer.php:4
+msgid "https://getprevel.com/plugins/prevel-3d-viewer/"
+msgstr "https://getprevel.com/plugins/prevel-3d-viewer/"
+
+#. Description of the plugin
+#: prevel-3d-viewer.php:5
+msgid "Show interactive 3D models (GLB, GLTF, STL, OBJ, FBX) on pages, posts and WooCommerce products with a shortcode, a block or an automatic product gallery placement."
+msgstr "Hiển thị mô hình 3D tương tác (GLB, GLTF, STL, OBJ, FBX) trên trang, bài viết và sản phẩm WooCommerce bằng shortcode, block hoặc tự động đặt vào album ảnh sản phẩm."
+
+#. Author of the plugin
+#: prevel-3d-viewer.php:11
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-3d-viewer.php:12
+msgid "https://getprevel.com"
+msgstr "https://getprevel.com"
+
+#: includes/class-pr3d-admin.php:80
+#: assets/js/block/index.js:115
+msgid "3D Viewer"
+msgstr "Trình xem 3D"
+
+#: includes/class-pr3d-admin.php:145
+msgid "Choose a 3D model"
+msgstr "Chọn mô hình 3D"
+
+#: includes/class-pr3d-admin.php:146
+msgid "Choose a poster image"
+msgstr "Chọn hình ảnh áp phích"
+
+#: includes/class-pr3d-admin.php:147
+msgid "Use this file"
+msgstr "Dùng file này"
+
+#: includes/class-pr3d-admin.php:148
+msgid "This file is not one of the enabled 3D formats."
+msgstr "File này không thuộc các định dạng 3D đã bật."
+
+#: includes/class-pr3d-admin.php:161
+#: includes/class-pr3d-admin.php:333
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-pr3d-admin.php:163
+#: includes/class-pr3d-admin.php:961
+msgid "Get Pro"
+msgstr "Nâng cấp Pro"
+
+#: includes/class-pr3d-admin.php:179
+#: includes/class-pr3d-admin.php:358
+msgid "Documentation"
+msgstr "Tài liệu"
+
+#: includes/class-pr3d-admin.php:180
+#: includes/class-pr3d-admin.php:360
+msgid "Support"
+msgstr "Hỗ trợ"
+
+#: includes/class-pr3d-admin.php:212
+#: includes/class-pr3d-admin.php:234
+#: includes/class-pr3d-meta-box.php:116
+msgid "You are not allowed to do this."
+msgstr "Bạn không được phép thực hiện thao tác này."
+
+#: includes/class-pr3d-admin.php:251
+msgid "Page expired"
+msgstr "Trang đã hết hạn"
+
+#: includes/class-pr3d-admin.php:265
+msgid "This page has expired. Reload and try again."
+msgstr "Trang này đã hết hạn. Hãy tải lại trang và thử lại."
+
+#: includes/class-pr3d-admin.php:331
+msgid "Models"
+msgstr "Mô hình"
+
+#: includes/class-pr3d-admin.php:332
+#: includes/class-pr3d-admin.php:443
+msgid "Add model"
+msgstr "Thêm mô hình"
+
+#: includes/class-pr3d-admin.php:334
+#: includes/class-pr3d-admin.php:357
+msgid "Help"
+msgstr "Trợ giúp"
+
+#: includes/class-pr3d-admin.php:363
+msgid "Sections"
+msgstr "Các phần"
+
+#: includes/class-pr3d-admin.php:376
+msgid "Part of the plugin was switched off after an error. Your site kept working. Turn on WP_DEBUG_LOG, or open WooCommerce > Status > Logs (source: prevel-3d-viewer), for details."
+msgstr "Một phần của plugin đã bị tắt sau khi gặp lỗi. Trang web của bạn vẫn hoạt động bình thường. Để xem chi tiết, hãy bật WP_DEBUG_LOG hoặc mở WooCommerce > Trạng thái > Nhật ký (nguồn: prevel-3d-viewer)."
+
+#: includes/class-pr3d-admin.php:380
+msgid "Mark as read"
+msgstr "Đánh dấu đã đọc"
+
+#: includes/class-pr3d-admin.php:452
+#: includes/class-pr3d-admin.php:534
+msgid "Your 3D models"
+msgstr "Mô hình 3D của bạn"
+
+#: includes/class-pr3d-admin.php:454
+msgid "No models yet"
+msgstr "Chưa có mô hình nào"
+
+#: includes/class-pr3d-admin.php:455
+msgid "Add a model here, or open any post, page or product and use the 3D Model box below the editor."
+msgstr "Thêm mô hình tại đây, hoặc mở bất kỳ bài viết, Trang hay sản phẩm nào và dùng hộp Mô hình 3D bên dưới công cụ soạn thảo."
+
+#: includes/class-pr3d-admin.php:468
+msgid "Search models"
+msgstr "Tìm kiếm mô hình"
+
+#: includes/class-pr3d-admin.php:469
+msgid "Search by title"
+msgstr "Tìm kiếm theo tiêu đề"
+
+#: includes/class-pr3d-admin.php:472
+msgid "Search"
+msgstr "Tìm kiếm"
+
+#: includes/class-pr3d-admin.php:489
+msgid "(no title)"
+msgstr "(không có tiêu đề)"
+
+#: includes/class-pr3d-admin.php:490
+msgid "Published"
+msgstr "Đã đăng"
+
+#: includes/class-pr3d-admin.php:504
+#: includes/class-pr3d-admin.php:591
+msgid "Title"
+msgstr "Tiêu đề"
+
+#: includes/class-pr3d-admin.php:505
+msgid "Type"
+msgstr "Loại"
+
+#: includes/class-pr3d-admin.php:506
+msgid "Format"
+msgstr "Định dạng"
+
+#: includes/class-pr3d-admin.php:507
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-pr3d-admin.php:508
+msgid "Product page"
+msgstr "Trang sản phẩm"
+
+#: includes/class-pr3d-admin.php:509
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/class-pr3d-admin.php:511
+msgid "No models match your search."
+msgstr "Không có mô hình nào khớp với tìm kiếm của bạn."
+
+#: includes/class-pr3d-admin.php:524
+msgid "Previous"
+msgstr "Trước"
+
+#: includes/class-pr3d-admin.php:525
+msgid "Next"
+msgstr "Tiếp"
+
+#: includes/class-pr3d-admin.php:528
+msgid "Pages"
+msgstr "Trang"
+
+#. translators: %s: number of models.
+#: includes/class-pr3d-admin.php:537
+#, php-format
+msgid "%s post, page or product has a 3D model."
+msgid_plural "%s posts, pages or products have a 3D model."
+msgstr[0] "%s bài viết, Trang hoặc sản phẩm có mô hình 3D."
+
+#: includes/class-pr3d-admin.php:567
+msgid "Not shown automatically"
+msgstr "Không tự động hiển thị"
+
+#: includes/class-pr3d-admin.php:568
+msgid "Above the product images"
+msgstr "Phía trên ảnh sản phẩm"
+
+#: includes/class-pr3d-admin.php:569
+msgid "Below the product summary"
+msgstr "Phía dưới phần tóm tắt sản phẩm"
+
+#: includes/class-pr3d-admin.php:570
+msgid "Instead of the product images"
+msgstr "Thay cho ảnh sản phẩm"
+
+#: includes/class-pr3d-admin.php:583
+msgid "Choose a model file in one of the enabled formats."
+msgstr "Hãy chọn một file mô hình thuộc một trong các định dạng đã bật."
+
+#: includes/class-pr3d-admin.php:585
+msgid "The draft could not be created. Please try again."
+msgstr "Không thể tạo bản nháp. Vui lòng thử lại."
+
+#: includes/class-pr3d-admin.php:593
+msgid "Leave empty to use the file name."
+msgstr "Để trống để dùng tên file."
+
+#: includes/class-pr3d-admin.php:597
+#: includes/class-pr3d-meta-box.php:135
+msgid "Model file"
+msgstr "File mô hình"
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-admin.php:601
+#, php-format
+msgid "Upload or choose a file from the media library, or paste a link. Enabled formats: %s."
+msgstr "Tải lên hoặc chọn một file từ Media, hoặc dán liên kết. Định dạng đã bật: %s."
+
+#: includes/class-pr3d-admin.php:607
+msgid "Create as"
+msgstr "Tạo dưới dạng"
+
+#: includes/class-pr3d-admin.php:611
+msgid "Page"
+msgstr "Trang"
+
+#: includes/class-pr3d-admin.php:612
+msgid "Post"
+msgstr "Bài viết"
+
+#: includes/class-pr3d-admin.php:617
+msgid "A draft is created with the viewer in it and opens in the editor. Products get their model in the product editor."
+msgstr "Một bản nháp có sẵn trình xem sẽ được tạo và mở trong công cụ soạn thảo. Sản phẩm được gán mô hình trong công cụ soạn thảo sản phẩm."
+
+#: includes/class-pr3d-admin.php:626
+msgid "Add a 3D model"
+msgstr "Thêm mô hình 3D"
+
+#: includes/class-pr3d-admin.php:627
+msgid "Every model lives on a post, page or product, so it can be shown with the block, the shortcode or on the product page."
+msgstr "Mỗi mô hình thuộc về một bài viết, Trang hoặc sản phẩm, nên có thể hiển thị bằng block, shortcode hoặc trên trang sản phẩm."
+
+#: includes/class-pr3d-admin.php:631
+msgid "Create draft"
+msgstr "Tạo bản nháp"
+
+#: includes/class-pr3d-admin.php:664
+#: includes/class-pr3d-meta-box.php:138
+#: assets/js/block/index.js:58
+#: assets/js/block/index.js:117
+msgid "Choose file"
+msgstr "Chọn file"
+
+#: includes/class-pr3d-admin.php:709
+#: includes/class-pr3d-meta-box.php:169
+#: assets/js/block/index.js:60
+msgid "Height"
+msgstr "Chiều cao"
+
+#: includes/class-pr3d-admin.php:709
+msgid "For example 500px, 60vh or 400. A post or block can set its own."
+msgstr "Ví dụ 500px, 60vh hoặc 400. Mỗi bài viết hoặc block có thể đặt giá trị riêng."
+
+#: includes/class-pr3d-admin.php:710
+#: includes/class-pr3d-meta-box.php:177
+#: assets/js/block/index.js:68
+msgid "Background colour"
+msgstr "Màu nền"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Model colour"
+msgstr "Màu mô hình"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Used for STL and OBJ files, which carry no colour of their own."
+msgstr "Dùng cho file STL và OBJ, vốn không có màu riêng."
+
+#: includes/class-pr3d-admin.php:712
+msgid "Loading bar colour"
+msgstr "Màu thanh tải"
+
+#: includes/class-pr3d-admin.php:714
+msgid "Buttons"
+msgstr "Nút"
+
+#: includes/class-pr3d-admin.php:718
+msgid "Bottom right"
+msgstr "Dưới cùng bên phải"
+
+#: includes/class-pr3d-admin.php:719
+msgid "Bottom left"
+msgstr "Dưới cùng bên trái"
+
+#: includes/class-pr3d-admin.php:727
+#: templates/viewer.php:60
+msgid "Fullscreen"
+msgstr "Toàn màn hình"
+
+#: includes/class-pr3d-admin.php:727
+msgid "Show the fullscreen button"
+msgstr "Hiện nút toàn màn hình"
+
+#: includes/class-pr3d-admin.php:728
+#: assets/js/block/index.js:78
+msgid "Auto-rotate"
+msgstr "Tự động xoay"
+
+#: includes/class-pr3d-admin.php:728
+msgid "Turn models slowly until the visitor touches them"
+msgstr "Xoay mô hình chậm cho đến khi khách truy cập chạm vào"
+
+#: includes/class-pr3d-admin.php:729
+#: assets/js/block/index.js:86
+msgid "Rotation speed"
+msgstr "Tốc độ xoay"
+
+#: includes/class-pr3d-admin.php:729
+msgid "1 is slow, 10 is fast."
+msgstr "1 là chậm, 10 là nhanh."
+
+#: includes/class-pr3d-admin.php:730
+msgid "Lazy loading"
+msgstr "Tải lười"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Load a model only when it scrolls into view"
+msgstr "Chỉ tải mô hình khi nó được cuộn vào vùng xem"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Keeps pages fast when the viewer is further down."
+msgstr "Giữ cho trang tải nhanh khi trình xem nằm ở phía dưới."
+
+#: includes/class-pr3d-admin.php:732
+msgid "Corner radius"
+msgstr "Bo góc"
+
+#: includes/class-pr3d-admin.php:732
+msgid "For example 8px. Use 0 for square corners."
+msgstr "Ví dụ 8px. Dùng 0 để có góc vuông."
+
+#: includes/class-pr3d-admin.php:733
+msgid "Border width"
+msgstr "Chiều rộng viền"
+
+#: includes/class-pr3d-admin.php:733
+msgid "Use 0 for no border."
+msgstr "Dùng 0 để không có viền."
+
+#: includes/class-pr3d-admin.php:734
+msgid "Border colour"
+msgstr "Màu viền"
+
+#: includes/class-pr3d-admin.php:736
+msgid "Shadow"
+msgstr "Hiệu ứng bóng"
+
+#: includes/class-pr3d-admin.php:740
+msgid "None"
+msgstr "Không có"
+
+#: includes/class-pr3d-admin.php:741
+msgid "Light"
+msgstr "Nhẹ"
+
+#: includes/class-pr3d-admin.php:742
+msgid "Medium"
+msgstr "Vừa"
+
+#: includes/class-pr3d-admin.php:743
+msgid "Strong"
+msgstr "Đậm"
+
+#: includes/class-pr3d-admin.php:744
+msgid "Custom"
+msgstr "Tuỳ chỉnh"
+
+#: includes/class-pr3d-admin.php:752
+msgid "Custom shadow"
+msgstr "Hiệu ứng bóng tuỳ chỉnh"
+
+#: includes/class-pr3d-admin.php:752
+msgid "A CSS box-shadow value, used when Shadow is Custom."
+msgstr "Một giá trị CSS box-shadow, được dùng khi Hiệu ứng bóng là Tuỳ chỉnh."
+
+#: includes/class-pr3d-admin.php:755
+msgid "Front right, from above"
+msgstr "Phía trước bên phải, từ trên xuống"
+
+#: includes/class-pr3d-admin.php:756
+msgid "Front left, from above"
+msgstr "Phía trước bên trái, từ trên xuống"
+
+#: includes/class-pr3d-admin.php:757
+msgid "Top"
+msgstr "Trên"
+
+#: includes/class-pr3d-admin.php:758
+msgid "Front"
+msgstr "Trước"
+
+#: includes/class-pr3d-admin.php:759
+msgid "Left"
+msgstr "Trái"
+
+#: includes/class-pr3d-admin.php:760
+msgid "Right"
+msgstr "Phải"
+
+#: includes/class-pr3d-admin.php:761
+msgid "Back"
+msgstr "Sau"
+
+#: includes/class-pr3d-admin.php:762
+msgid "Bottom"
+msgstr "Dưới"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Light from"
+msgstr "Hướng chiếu sáng"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Choose up to three. The first one casts the ground shadow."
+msgstr "Chọn tối đa ba hướng. Hướng đầu tiên tạo bóng trên mặt đất."
+
+#: includes/class-pr3d-admin.php:772
+msgid "Light colour"
+msgstr "Màu ánh sáng"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Room light"
+msgstr "Ánh sáng môi trường"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Soft light from every side, 0 to 2."
+msgstr "Ánh sáng dịu từ mọi phía, từ 0 đến 2."
+
+#: includes/class-pr3d-admin.php:774
+msgid "Main light"
+msgstr "Ánh sáng chính"
+
+#: includes/class-pr3d-admin.php:774
+msgid "Light from the chosen directions, 0 to 2."
+msgstr "Ánh sáng từ các hướng đã chọn, từ 0 đến 2."
+
+#: includes/class-pr3d-admin.php:775
+msgid "Ground shadow"
+msgstr "Bóng mặt đất"
+
+#: includes/class-pr3d-admin.php:775
+msgid "Show a soft shadow under the model"
+msgstr "Hiện bóng mờ bên dưới mô hình"
+
+#: includes/class-pr3d-admin.php:776
+msgid "Shadow strength"
+msgstr "Độ đậm của bóng"
+
+#: includes/class-pr3d-admin.php:776
+msgid "0 is invisible, 1 is black."
+msgstr "0 là vô hình, 1 là màu đen."
+
+#: includes/class-pr3d-admin.php:785
+msgid "Allowed formats"
+msgstr "Định dạng được phép"
+
+#: includes/class-pr3d-admin.php:785
+msgid "Only these can be uploaded and shown. Uploads are checked: the file content must match its extension."
+msgstr "Chỉ những định dạng này mới được tải lên và hiển thị. File tải lên sẽ được kiểm tra: nội dung file phải khớp với phần mở rộng."
+
+#: includes/class-pr3d-admin.php:787
+#: includes/class-pr3d-admin.php:904
+msgid "Largest upload"
+msgstr "Dung lượng tải lên tối đa"
+
+#. translators: %s: upload limit of the server.
+#: includes/class-pr3d-admin.php:791
+#, php-format
+msgid "In MB, for 3D files. 0 means only the server limit applies (%s on this site). Large models load slowly on phones."
+msgstr "Tính bằng MB, cho file 3D. 0 nghĩa là chỉ áp dụng giới hạn của máy chủ (%s trên trang web này). Mô hình lớn tải chậm trên điện thoại."
+
+#: includes/class-pr3d-admin.php:799
+msgid "Product pages"
+msgstr "Trang sản phẩm"
+
+#: includes/class-pr3d-admin.php:800
+msgid "Show the model on product pages automatically"
+msgstr "Tự động hiển thị mô hình trên trang sản phẩm"
+
+#: includes/class-pr3d-admin.php:801
+msgid "Each product can still choose its own place, or none, in its 3D Model box."
+msgstr "Mỗi sản phẩm vẫn có thể chọn vị trí riêng, hoặc không hiển thị, trong hộp Mô hình 3D của nó."
+
+#: includes/class-pr3d-admin.php:801
+msgid "WooCommerce is not active. These settings apply once it is."
+msgstr "WooCommerce chưa được kích hoạt. Các cài đặt này sẽ áp dụng khi WooCommerce được kích hoạt."
+
+#: includes/class-pr3d-admin.php:804
+msgid "Place"
+msgstr "Vị trí"
+
+#: includes/class-pr3d-admin.php:806
+msgid "Works with classic and block themes: the model is placed next to the product gallery."
+msgstr "Hoạt động với giao diện cổ điển và giao diện khối: mô hình được đặt cạnh album ảnh sản phẩm."
+
+#: includes/class-pr3d-admin.php:810
+msgid "Debug"
+msgstr "Debug"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Write viewer details to the browser console"
+msgstr "Ghi thông tin chi tiết của trình xem vào console của trình duyệt"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Turn on only while looking into a problem."
+msgstr "Chỉ bật khi đang tìm hiểu một sự cố."
+
+#: includes/class-pr3d-admin.php:811
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Delete settings and model links when the plugin is deleted"
+msgstr "Xoá cài đặt và liên kết mô hình khi xoá plugin"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Off by default. Model files in the media library are never deleted, and deactivating deletes nothing."
+msgstr "Mặc định tắt. File mô hình trong Media không bao giờ bị xoá, và việc tắt plugin không xoá gì cả."
+
+#: includes/class-pr3d-admin.php:815
+msgid "Save changes"
+msgstr "Lưu thay đổi"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Viewer"
+msgstr "Trình xem"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Defaults for every viewer. A post, page, product or block can change height, colours and rotation."
+msgstr "Mặc định cho mọi trình xem. Mỗi bài viết, Trang, sản phẩm hoặc block có thể thay đổi chiều cao, màu sắc và chế độ xoay."
+
+#: includes/class-pr3d-admin.php:826
+msgid "Frame"
+msgstr "Khung"
+
+#: includes/class-pr3d-admin.php:827
+msgid "Light and shadow"
+msgstr "Ánh sáng và bóng đổ"
+
+#: includes/class-pr3d-admin.php:828
+msgid "Files"
+msgstr "File"
+
+#: includes/class-pr3d-admin.php:829
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/class-pr3d-admin.php:830
+msgid "Troubleshooting and data"
+msgstr "Khắc phục sự cố và dữ liệu"
+
+#: includes/class-pr3d-admin.php:865
+msgid "Upload a GLB, glTF, STL, OBJ or FBX file to the media library. GLB is the best choice: one file, with colours and textures."
+msgstr "Tải file GLB, glTF, STL, OBJ hoặc FBX lên Media. GLB là lựa chọn tốt nhất: một file duy nhất, có cả màu sắc và texture."
+
+#: includes/class-pr3d-admin.php:866
+msgid "Block editor: add the \"3D Viewer\" block and choose the file."
+msgstr "Công cụ soạn thảo block: thêm block \"Trình xem 3D\" và chọn file."
+
+#: includes/class-pr3d-admin.php:867
+msgid "Any post, page or product: fill the 3D Model box below the editor, then place [prevel_3d_viewer] in the content. On products the model can appear on its own (see Settings > WooCommerce)."
+msgstr "Bất kỳ bài viết, Trang hoặc sản phẩm nào: điền hộp Mô hình 3D bên dưới công cụ soạn thảo, sau đó đặt [prevel_3d_viewer] vào nội dung. Với sản phẩm, mô hình có thể tự hiển thị (xem Cài đặt > WooCommerce)."
+
+#: includes/class-pr3d-admin.php:868
+msgid "Anywhere else: [prevel_3d_viewer id=\"123\"] shows the model of post 123, [prevel_3d_viewer url=\"https://...\"] shows a file directly."
+msgstr "Ở bất kỳ nơi nào khác: [prevel_3d_viewer id=\"123\"] hiển thị mô hình của bài viết 123, [prevel_3d_viewer url=\"https://...\"] hiển thị trực tiếp một file."
+
+#: includes/class-pr3d-admin.php:870
+msgid "Shortcode options: height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+msgstr "Tuỳ chọn shortcode: height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+
+#: includes/class-pr3d-admin.php:871
+msgid "A .gltf file that uses separate .bin or texture files needs them next to it under the same names. Upload a .glb instead to avoid this."
+msgstr "File .gltf dùng file .bin hoặc file texture riêng cần có các file đó nằm cạnh nó với đúng tên. Hãy tải lên file .glb để tránh việc này."
+
+#: includes/class-pr3d-admin.php:876
+msgid "Show a model"
+msgstr "Hiển thị mô hình"
+
+#: includes/class-pr3d-admin.php:885
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-pr3d-admin.php:891
+msgid "Too old"
+msgstr "Quá cũ"
+
+#: includes/class-pr3d-admin.php:906
+msgid "Small: ask your host to raise upload_max_filesize"
+msgstr "Nhỏ: hãy yêu cầu nhà cung cấp hosting của bạn tăng upload_max_filesize"
+
+#: includes/class-pr3d-admin.php:913
+msgid "Compatibility"
+msgstr "Tương thích"
+
+#: includes/class-pr3d-admin.php:914
+msgid "All checks passed"
+msgstr "Tất cả kiểm tra đều đạt"
+
+#: includes/class-pr3d-admin.php:914
+msgid "Needs attention"
+msgstr "Cần chú ý"
+
+#: includes/class-pr3d-admin.php:917
+msgid "Check"
+msgstr "Mục kiểm tra"
+
+#: includes/class-pr3d-admin.php:918
+msgid "This site"
+msgstr "Trang web này"
+
+#: includes/class-pr3d-admin.php:919
+msgid "Result"
+msgstr "Kết quả"
+
+#: includes/class-pr3d-admin.php:931
+msgid "System report"
+msgstr "Báo cáo hệ thống"
+
+#: includes/class-pr3d-admin.php:932
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "Dán nội dung này vào yêu cầu hỗ trợ của bạn. Không có gì được gửi tự động."
+
+#: includes/class-pr3d-admin.php:935
+msgid "Copy report"
+msgstr "Sao chép báo cáo"
+
+#: includes/class-pr3d-admin.php:939
+msgid "Copied"
+msgstr "Đã sao chép"
+
+#: includes/class-pr3d-admin.php:955
+msgid "Prevel 3D Viewer Pro"
+msgstr "Prevel 3D Viewer Pro"
+
+#: includes/class-pr3d-admin.php:956
+msgid "An optional add-on. Everything on this screen keeps working without it."
+msgstr "Một tiện ích bổ sung không bắt buộc. Mọi thứ trên trang này vẫn hoạt động khi không có nó."
+
+#: includes/class-pr3d-admin.php:957
+msgid "Pro adds a model gallery (several models in one viewer, switched with tabs) and a different model for each product variation."
+msgstr "Pro thêm album mô hình (nhiều mô hình trong một trình xem, chuyển đổi bằng tab) và một mô hình riêng cho mỗi biến thể sản phẩm."
+
+#: includes/class-pr3d-admin.php:958
+msgid "See all Pro features"
+msgstr "Xem tất cả tính năng Pro"
+
+#: includes/class-pr3d-frontend.php:136
+msgid "The 3D model could not be loaded."
+msgstr "Không thể tải mô hình 3D."
+
+#: includes/class-pr3d-frontend.php:137
+msgid "No 3D model is set."
+msgstr "Chưa đặt mô hình 3D."
+
+#: includes/class-pr3d-frontend.php:138
+msgid "This 3D file format is not supported."
+msgstr "Định dạng file 3D này không được hỗ trợ."
+
+#: includes/class-pr3d-frontend.php:139
+msgid "Your browser cannot show 3D content (it needs WebGL 2)."
+msgstr "Trình duyệt của bạn không thể hiển thị nội dung 3D (cần có WebGL 2)."
+
+#: includes/class-pr3d-frontend.php:140
+msgid "The 3D viewer did not start. Please reload the page."
+msgstr "Trình xem 3D không khởi động được. Vui lòng tải lại trang."
+
+#. translators: %s: model file name.
+#: includes/class-pr3d-frontend.php:221
+#, php-format
+msgid "3D model: %s. The interactive viewer shows on the published page."
+msgstr "Mô hình 3D: %s. Trình xem tương tác sẽ hiển thị trên trang đã đăng."
+
+#: includes/class-pr3d-frontend.php:223
+msgid "Choose a GLB, glTF, STL, OBJ or FBX file in the block settings."
+msgstr "Hãy chọn một file GLB, glTF, STL, OBJ hoặc FBX trong phần cài đặt block."
+
+#: includes/class-pr3d-meta-box.php:35
+msgid "3D Model"
+msgstr "Mô hình 3D"
+
+#: includes/class-pr3d-meta-box.php:103
+msgid "The 3D model settings were not saved."
+msgstr "Cài đặt mô hình 3D chưa được lưu."
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-meta-box.php:145
+#, php-format
+msgid "Enabled formats: %s. Show it with the [prevel_3d_viewer] shortcode or the 3D Viewer block."
+msgstr "Định dạng đã bật: %s. Hiển thị bằng shortcode [prevel_3d_viewer] hoặc block Trình xem 3D."
+
+#: includes/class-pr3d-meta-box.php:155
+msgid "On the product page"
+msgstr "Trên trang sản phẩm"
+
+#: includes/class-pr3d-meta-box.php:157
+msgid "Use the setting of the plugin"
+msgstr "Dùng cài đặt của plugin"
+
+#: includes/class-pr3d-meta-box.php:166
+msgid "Display options"
+msgstr "Tuỳ chọn hiển thị"
+
+#: includes/class-pr3d-meta-box.php:173
+msgid "Model colour (STL, OBJ)"
+msgstr "Màu mô hình (STL, OBJ)"
+
+#: includes/class-pr3d-meta-box.php:181
+msgid "Auto-rotate this model"
+msgstr "Tự động xoay mô hình này"
+
+#: includes/class-pr3d-meta-box.php:184
+msgid "Poster image"
+msgstr "Hình ảnh áp phích"
+
+#: includes/class-pr3d-meta-box.php:187
+msgid "Choose image"
+msgstr "Chọn ảnh"
+
+#: includes/class-pr3d-meta-box.php:189
+msgid "Shown until the model has loaded."
+msgstr "Hiển thị cho đến khi mô hình tải xong."
+
+#: includes/class-pr3d-meta-box.php:192
+msgid "Camera position"
+msgstr "Vị trí camera"
+
+#: includes/class-pr3d-meta-box.php:196
+msgid "Camera looks at"
+msgstr "Camera nhìn vào"
+
+#: includes/class-pr3d-meta-box.php:200
+msgid "Empty fields use the plugin settings. Camera values are x,y,z; the model is scaled to 3 units, so 0,0,3.75 is straight in front."
+msgstr "Các trường để trống sẽ dùng cài đặt của plugin. Giá trị camera có dạng x,y,z; mô hình được thu phóng về 3 đơn vị, nên 0,0,3.75 là ngay phía trước."
+
+#. translators: 1: required PHP version, 2: required WordPress version.
+#: includes/class-pr3d-plugin.php:79
+#, php-format
+msgid "Prevel 3D Viewer is paused: it needs PHP %1$s and WordPress %2$s or newer."
+msgstr "Prevel 3D Viewer đang tạm dừng: cần PHP %1$s và WordPress %2$s trở lên."
+
+#. translators: 1: file size, 2: size limit.
+#: includes/class-pr3d-upload.php:111
+#, php-format
+msgid "This 3D model is %1$s. The limit set in 3D Viewer settings is %2$s."
+msgstr "Mô hình 3D này có dung lượng %1$s. Giới hạn trong cài đặt Trình xem 3D là %2$s."
+
+#: templates/viewer.php:18
+msgid "3D model viewer"
+msgstr "Trình xem mô hình 3D"
+
+#: templates/viewer.php:25
+msgid "Loading 3D model..."
+msgstr "Đang tải mô hình 3D..."
+
+#: templates/viewer.php:47
+msgid "Zoom in"
+msgstr "Phóng to"
+
+#: templates/viewer.php:50
+msgid "Zoom out"
+msgstr "Thu nhỏ"
+
+#: templates/viewer.php:55
+msgid "Reset view"
+msgstr "Đặt lại chế độ xem"
+
+#: assets/js/block/index.js:49
+msgid "3D model"
+msgstr "Mô hình 3D"
+
+#: assets/js/block/index.js:51
+msgid "Model file URL"
+msgstr "URL file mô hình"
+
+#: assets/js/block/index.js:56
+msgid "GLB, glTF, STL, OBJ or FBX."
+msgstr "GLB, glTF, STL, OBJ hoặc FBX."
+
+#: assets/js/block/index.js:65
+msgid "For example 500px or 60vh."
+msgstr "Ví dụ 500px hoặc 60vh."
+
+#: assets/js/block/index.js:73
+msgid "A hex colour such as #f8f9fa."
+msgstr "Một mã màu hex như #f8f9fa."
+
+#: assets/js/block/index.js:76
+msgid "Viewer options"
+msgstr "Tuỳ chọn trình xem"
+
+#: assets/js/block/index.js:80
+msgid "Not set here: the plugin settings apply."
+msgstr "Chưa đặt ở đây: áp dụng cài đặt của plugin."
+
+#: assets/js/block/index.js:100
+msgid "Use the plugin settings"
+msgstr "Dùng cài đặt của plugin"
+
+#: assets/js/block/index.js:102
+msgid "Fullscreen button"
+msgstr "Nút toàn màn hình"
+
+#: assets/js/block/index.js:116
+msgid "Upload a 3D model or choose one from the media library."
+msgstr "Tải lên một mô hình 3D hoặc chọn từ Media."
+
+#: assets/js/block/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "Trình xem 3D"
+
+#: assets/js/block/block.json
+msgctxt "block description"
+msgid "Show an interactive 3D model (GLB, glTF, STL, OBJ, FBX) that visitors can rotate and zoom."
+msgstr "Hiển thị mô hình 3D tương tác (GLB, glTF, STL, OBJ, FBX) mà khách truy cập có thể xoay và thu phóng."
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "model"
+msgstr "mô hình"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "glb"
+msgstr "glb"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "stl"
+msgstr "stl"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr "trình xem"

@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "prevel-3d-viewer/viewer",
+	"version": "1.3.0",
+	"title": "3D Viewer",
+	"category": "media",
+	"icon": "format-image",
+	"description": "Show an interactive 3D model (GLB, glTF, STL, OBJ, FBX) that visitors can rotate and zoom.",
+	"textdomain": "prevel-3d-viewer",
+	"attributes": {
+		"url": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "string",
+			"default": ""
+		},
+		"background": {
+			"type": "string",
+			"default": ""
+		},
+		"autorotate": {
+			"type": "boolean"
+		},
+		"autorotateSpeed": {
+			"type": "number"
+		},
+		"fullscreen": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "file:./index.js",
+	"keywords": [
+		"3d",
+		"model",
+		"glb",
+		"stl",
+		"viewer"
+	]
+}

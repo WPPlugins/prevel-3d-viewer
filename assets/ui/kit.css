@@ -1,0 +1,665 @@
+/*
+ * Prevel UI kit 2.0
+ *
+ * Every rule lives under .pr3d-app, so two Prevel plugins on the same site never
+ * style each other. The pr3d prefix is replaced per plugin by araclar/yeni-eklenti.py.
+ * Brand: black, white, lime. No gradients, no glass, no emoji, no sparkle icons.
+ */
+
+@font-face {
+	font-family: "PR3D Urbanist";
+	font-style: normal;
+	font-weight: 500 700;
+	font-display: swap;
+	src: url("../fonts/urbanist-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "PR3D Urbanist";
+	font-style: normal;
+	font-weight: 500 700;
+	font-display: swap;
+	src: url("../fonts/urbanist-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.pr3d-app {
+	/* Brand */
+	--pr3d-black: #0a0a0a;
+	--pr3d-white: #ffffff;
+	--pr3d-lime: #bbef18;
+	--pr3d-lime-strong: #a8d916;
+	--pr3d-lime-soft: #f2fcd3;
+
+	/* Neutrals, derived from black */
+	--pr3d-ink: #0a0a0a;
+	--pr3d-ink-2: #3d3d3d;
+	--pr3d-ink-3: #6b6b6b;
+	--pr3d-line: #e6e6e6;
+	--pr3d-line-strong: #cfcfcf;
+	--pr3d-surface: #ffffff;
+	--pr3d-canvas: #f6f6f4;
+
+	/* State: muted, only for status */
+	--pr3d-danger: #b3261e;
+	--pr3d-danger-soft: #fbecea;
+	--pr3d-warning: #7a5600;
+	--pr3d-warning-soft: #fff4d6;
+
+	/* Type */
+	--pr3d-font-display: "PR3D Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	--pr3d-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	--pr3d-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+	/* Space: 8 px grid */
+	--pr3d-s1: 4px;
+	--pr3d-s2: 8px;
+	--pr3d-s3: 12px;
+	--pr3d-s4: 16px;
+	--pr3d-s5: 24px;
+	--pr3d-s6: 32px;
+	--pr3d-s7: 48px;
+
+	--pr3d-radius: 6px;
+	--pr3d-radius-pill: 999px;
+	--pr3d-shadow: 0 1px 2px rgba(10, 10, 10, 0.06);
+	--pr3d-focus: 0 0 0 2px var(--pr3d-white), 0 0 0 4px var(--pr3d-ink);
+	--pr3d-motion: 0.12s;
+
+	margin: 0 0 0 -20px;
+	padding: 0 0 var(--pr3d-s7);
+	color: var(--pr3d-ink);
+	font-family: var(--pr3d-font-body);
+	font-size: 14px;
+	line-height: 1.5;
+	background: var(--pr3d-canvas);
+	min-height: calc(100vh - 32px);
+	box-sizing: border-box;
+}
+
+.pr3d-app *,
+.pr3d-app *::before,
+.pr3d-app *::after {
+	box-sizing: inherit;
+}
+
+.pr3d-app h1,
+.pr3d-app h2,
+.pr3d-app h3 {
+	font-family: var(--pr3d-font-display);
+	color: inherit;
+	margin: 0;
+	padding: 0;
+	letter-spacing: -0.01em;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.pr3d-app .pr3d-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--pr3d-s4);
+	padding: var(--pr3d-s4) var(--pr3d-s6);
+	background: var(--pr3d-black);
+	color: var(--pr3d-white);
+}
+
+.pr3d-app .pr3d-header__title {
+	display: flex;
+	align-items: baseline;
+	gap: var(--pr3d-s3);
+	font-size: 20px;
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.pr3d-app .pr3d-header__version {
+	font-family: var(--pr3d-font-body);
+	font-size: 12px;
+	font-weight: 500;
+	color: rgba(255, 255, 255, 0.6);
+}
+
+.pr3d-app .pr3d-header__links {
+	display: flex;
+	gap: var(--pr3d-s5);
+}
+
+.pr3d-app .pr3d-header__links a {
+	color: rgba(255, 255, 255, 0.8);
+	text-decoration: none;
+	font-size: 13px;
+}
+
+.pr3d-app .pr3d-header__links a:hover {
+	color: var(--pr3d-white);
+}
+
+.pr3d-app .pr3d-header__links a:focus-visible {
+	outline: 2px solid var(--pr3d-lime);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+/* Tabs -------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-tabs {
+	display: flex;
+	gap: var(--pr3d-s5);
+	padding: 0 var(--pr3d-s6);
+	background: var(--pr3d-surface);
+	border-bottom: 1px solid var(--pr3d-line);
+}
+
+.pr3d-app .pr3d-tabs a {
+	display: inline-block;
+	padding: var(--pr3d-s4) 0 calc(var(--pr3d-s4) - 3px);
+	border-bottom: 3px solid transparent;
+	color: var(--pr3d-ink-3);
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.pr3d-app .pr3d-tabs a:hover {
+	color: var(--pr3d-ink);
+}
+
+.pr3d-app .pr3d-tabs a[aria-current="page"] {
+	color: var(--pr3d-ink);
+	border-bottom-color: var(--pr3d-lime);
+}
+
+.pr3d-app .pr3d-tabs a:focus-visible {
+	outline: none;
+	box-shadow: var(--pr3d-focus);
+}
+
+/* Layout ------------------------------------------------------------------ */
+
+.pr3d-app .pr3d-body {
+	max-width: 1120px;
+	padding: var(--pr3d-s6);
+}
+
+.pr3d-app .wp-header-end {
+	visibility: hidden;
+	margin: 0;
+}
+
+.pr3d-app > .notice,
+.pr3d-app > div.updated,
+.pr3d-app > div.error {
+	margin: var(--pr3d-s4) var(--pr3d-s6) 0;
+}
+
+.pr3d-app .pr3d-stack {
+	display: grid;
+	gap: var(--pr3d-s5);
+}
+
+.pr3d-app .pr3d-grid {
+	display: grid;
+	gap: var(--pr3d-s4);
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Card -------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-card {
+	min-width: 0;
+	background: var(--pr3d-surface);
+	border: 1px solid var(--pr3d-line);
+	border-radius: var(--pr3d-radius);
+	box-shadow: var(--pr3d-shadow);
+}
+
+.pr3d-app .pr3d-card__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--pr3d-s4);
+	padding: var(--pr3d-s4) var(--pr3d-s5);
+	border-bottom: 1px solid var(--pr3d-line);
+}
+
+.pr3d-app .pr3d-card__title {
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.pr3d-app .pr3d-card__desc {
+	margin: 2px 0 0;
+	color: var(--pr3d-ink-3);
+	font-size: 13px;
+}
+
+.pr3d-app .pr3d-card__body {
+	padding: var(--pr3d-s5);
+}
+
+.pr3d-app .pr3d-card__foot {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--pr3d-s3);
+	padding: var(--pr3d-s4) var(--pr3d-s5);
+	border-top: 1px solid var(--pr3d-line);
+	background: #fbfbfa;
+	border-radius: 0 0 var(--pr3d-radius) var(--pr3d-radius);
+}
+
+/* Stat -------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-stat {
+	padding: var(--pr3d-s5);
+}
+
+.pr3d-app .pr3d-stat__label {
+	color: var(--pr3d-ink-3);
+	font-size: 13px;
+}
+
+.pr3d-app .pr3d-stat__value {
+	margin-top: var(--pr3d-s2);
+	font-family: var(--pr3d-font-display);
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1;
+	font-variant-numeric: tabular-nums;
+}
+
+.pr3d-app .pr3d-stat__note {
+	margin-top: var(--pr3d-s2);
+	color: var(--pr3d-ink-3);
+	font-size: 12px;
+}
+
+/* Buttons ----------------------------------------------------------------- */
+
+.pr3d-app .pr3d-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 36px;
+	padding: 0 var(--pr3d-s4);
+	border: 1px solid transparent;
+	border-radius: var(--pr3d-radius);
+	font-family: var(--pr3d-font-body);
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color var(--pr3d-motion) ease, border-color var(--pr3d-motion) ease;
+}
+
+.pr3d-app .pr3d-btn:focus-visible {
+	outline: none;
+	box-shadow: var(--pr3d-focus);
+}
+
+.pr3d-app .pr3d-btn[disabled],
+.pr3d-app .pr3d-btn[aria-disabled="true"] {
+	opacity: 0.45;
+	cursor: not-allowed;
+}
+
+.pr3d-app .pr3d-btn--primary {
+	background: var(--pr3d-lime);
+	color: var(--pr3d-black);
+}
+
+.pr3d-app .pr3d-btn--primary:hover {
+	background: var(--pr3d-lime-strong);
+	color: var(--pr3d-black);
+}
+
+.pr3d-app .pr3d-btn--secondary {
+	background: var(--pr3d-surface);
+	border-color: var(--pr3d-line-strong);
+	color: var(--pr3d-ink);
+}
+
+.pr3d-app .pr3d-btn--secondary:hover {
+	border-color: var(--pr3d-ink);
+	color: var(--pr3d-ink);
+}
+
+.pr3d-app .pr3d-btn--dark {
+	background: var(--pr3d-black);
+	color: var(--pr3d-white);
+}
+
+.pr3d-app .pr3d-btn--dark:hover {
+	background: var(--pr3d-ink-2);
+	color: var(--pr3d-white);
+}
+
+.pr3d-app .pr3d-btn--danger {
+	background: var(--pr3d-surface);
+	border-color: var(--pr3d-line-strong);
+	color: var(--pr3d-danger);
+}
+
+.pr3d-app .pr3d-btn--danger:hover {
+	border-color: var(--pr3d-danger);
+	color: var(--pr3d-danger);
+}
+
+/* Badge ------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 2px 10px;
+	border-radius: var(--pr3d-radius-pill);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 20px;
+	background: var(--pr3d-canvas);
+	color: var(--pr3d-ink-2);
+	border: 1px solid var(--pr3d-line);
+}
+
+.pr3d-app .pr3d-badge::before {
+	content: "";
+	width: 6px;
+	height: 6px;
+	border-radius: 50%;
+	background: var(--pr3d-ink-3);
+}
+
+.pr3d-app .pr3d-badge--ok::before {
+	background: #5f8f00;
+}
+
+.pr3d-app .pr3d-badge--ok {
+	background: var(--pr3d-lime-soft);
+	border-color: #dcef9e;
+	color: #304600;
+}
+
+.pr3d-app .pr3d-badge--warning::before {
+	background: var(--pr3d-warning);
+}
+
+.pr3d-app .pr3d-badge--warning {
+	background: var(--pr3d-warning-soft);
+	border-color: #f2dfa6;
+	color: var(--pr3d-warning);
+}
+
+.pr3d-app .pr3d-badge--danger::before {
+	background: var(--pr3d-danger);
+}
+
+.pr3d-app .pr3d-badge--danger {
+	background: var(--pr3d-danger-soft);
+	border-color: #f1c9c5;
+	color: var(--pr3d-danger);
+}
+
+/* Notice (inside our pages) ----------------------------------------------- */
+
+.pr3d-app .pr3d-notice {
+	display: flex;
+	gap: var(--pr3d-s3);
+	padding: var(--pr3d-s3) var(--pr3d-s4);
+	border: 1px solid var(--pr3d-line);
+	border-left: 3px solid var(--pr3d-ink);
+	border-radius: var(--pr3d-radius);
+	background: var(--pr3d-surface);
+}
+
+.pr3d-app .pr3d-notice p {
+	margin: 0;
+}
+
+.pr3d-app .pr3d-notice--ok {
+	border-left-color: var(--pr3d-lime-strong);
+}
+
+.pr3d-app .pr3d-notice--warning {
+	border-left-color: var(--pr3d-warning);
+	background: var(--pr3d-warning-soft);
+}
+
+.pr3d-app .pr3d-notice--danger {
+	border-left-color: var(--pr3d-danger);
+	background: var(--pr3d-danger-soft);
+}
+
+/* Form -------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-field {
+	display: grid;
+	grid-template-columns: minmax(180px, 260px) 1fr;
+	gap: var(--pr3d-s5);
+	padding: var(--pr3d-s4) 0;
+	border-bottom: 1px solid var(--pr3d-line);
+}
+
+.pr3d-app .pr3d-field:first-child {
+	padding-top: 0;
+}
+
+.pr3d-app .pr3d-field:last-child {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+
+.pr3d-app .pr3d-field__label {
+	font-weight: 600;
+}
+
+.pr3d-app .pr3d-field__help {
+	margin: var(--pr3d-s1) 0 0;
+	color: var(--pr3d-ink-3);
+	font-size: 13px;
+}
+
+.pr3d-app input[type="text"].pr3d-input,
+.pr3d-app input[type="number"].pr3d-input,
+.pr3d-app input[type="email"].pr3d-input,
+.pr3d-app input[type="url"].pr3d-input,
+.pr3d-app select.pr3d-input,
+.pr3d-app textarea.pr3d-input {
+	width: 100%;
+	max-width: 420px;
+	min-height: 36px;
+	padding: 6px 10px;
+	border: 1px solid var(--pr3d-line-strong);
+	border-radius: var(--pr3d-radius);
+	background: var(--pr3d-surface);
+	color: var(--pr3d-ink);
+	font-size: 14px;
+	box-shadow: none;
+}
+
+.pr3d-app select.pr3d-input {
+	height: 36px;
+	padding: 0 28px 0 10px;
+	line-height: 34px;
+}
+
+.pr3d-app .pr3d-input:focus {
+	border-color: var(--pr3d-ink);
+	box-shadow: 0 0 0 1px var(--pr3d-ink);
+	outline: none;
+}
+
+/* Toggle */
+
+.pr3d-app .pr3d-toggle {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: var(--pr3d-s3);
+	cursor: pointer;
+}
+
+.pr3d-app .pr3d-toggle input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.pr3d-app .pr3d-toggle__track {
+	position: relative;
+	flex-shrink: 0;
+	width: 40px;
+	height: 22px;
+	border-radius: var(--pr3d-radius-pill);
+	background: var(--pr3d-line-strong);
+	transition: background-color var(--pr3d-motion) ease;
+}
+
+.pr3d-app .pr3d-toggle__track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: var(--pr3d-white);
+	box-shadow: 0 1px 2px rgba(10, 10, 10, 0.25);
+	transition: transform var(--pr3d-motion) ease;
+}
+
+.pr3d-app .pr3d-toggle input:checked + .pr3d-toggle__track {
+	background: var(--pr3d-black);
+}
+
+.pr3d-app .pr3d-toggle input:checked + .pr3d-toggle__track::after {
+	transform: translateX(18px);
+	background: var(--pr3d-lime);
+}
+
+.pr3d-app .pr3d-toggle input:focus-visible + .pr3d-toggle__track {
+	box-shadow: var(--pr3d-focus);
+}
+
+/* Table ------------------------------------------------------------------- */
+
+.pr3d-app .pr3d-table-wrap {
+	max-width: 100%;
+	overflow-x: auto;
+}
+
+.pr3d-app .pr3d-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.pr3d-app .pr3d-table th,
+.pr3d-app .pr3d-table td {
+	padding: var(--pr3d-s3) var(--pr3d-s5);
+	text-align: left;
+	border-bottom: 1px solid var(--pr3d-line);
+	vertical-align: middle;
+}
+
+.pr3d-app .pr3d-table th {
+	color: var(--pr3d-ink-3);
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	background: #fbfbfa;
+}
+
+.pr3d-app .pr3d-table tr:last-child td {
+	border-bottom: 0;
+}
+
+.pr3d-app .pr3d-table td.pr3d-num {
+	font-variant-numeric: tabular-nums;
+	text-align: right;
+}
+
+/* Empty state ------------------------------------------------------------- */
+
+.pr3d-app .pr3d-empty {
+	padding: var(--pr3d-s7) var(--pr3d-s5);
+	text-align: center;
+}
+
+.pr3d-app .pr3d-empty__title {
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.pr3d-app .pr3d-empty__text {
+	max-width: 420px;
+	margin: var(--pr3d-s2) auto var(--pr3d-s5);
+	color: var(--pr3d-ink-3);
+}
+
+/* Code / system report ---------------------------------------------------- */
+
+.pr3d-app .pr3d-code {
+	display: block;
+	width: 100%;
+	min-height: 220px;
+	padding: var(--pr3d-s4);
+	border: 1px solid var(--pr3d-line);
+	border-radius: var(--pr3d-radius);
+	background: #fbfbfa;
+	color: var(--pr3d-ink-2);
+	font-family: var(--pr3d-font-mono);
+	font-size: 12px;
+	line-height: 1.6;
+	white-space: pre;
+	resize: vertical;
+}
+
+.pr3d-app .pr3d-muted {
+	color: var(--pr3d-ink-3);
+}
+
+.pr3d-app .screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+}
+
+/* Small screens ----------------------------------------------------------- */
+
+@media (max-width: 782px) {
+	.pr3d-app {
+		margin-left: -10px;
+	}
+
+	.pr3d-app .pr3d-header,
+	.pr3d-app .pr3d-tabs,
+	.pr3d-app .pr3d-body {
+		padding-left: var(--pr3d-s4);
+		padding-right: var(--pr3d-s4);
+	}
+
+	.pr3d-app .pr3d-header__links {
+		display: none;
+	}
+
+	.pr3d-app .pr3d-tabs {
+		overflow-x: auto;
+	}
+
+	.pr3d-app .pr3d-field {
+		grid-template-columns: 1fr;
+		gap: var(--pr3d-s2);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pr3d-app {
+		--pr3d-motion: 0s;
+	}
+}

@@ -1,0 +1,878 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-29 02:12+0300\n"
+"POT-Creation-Date: 2026-12-28T23:12:38+00:00\n"
+"Project-Id-Version: Prevel 3D Viewer 1.3.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-3d-viewer\n"
+"X-Domain: prevel-3d-viewer\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Plugin Name of the plugin
+#: prevel-3d-viewer.php:3
+#: includes/class-pr3d-admin.php:79
+#: includes/class-pr3d-admin.php:355
+msgid "Prevel 3D Viewer"
+msgstr "Prevel 3D Viewer"
+
+#. Plugin URI of the plugin
+#: prevel-3d-viewer.php:4
+msgid "https://getprevel.com/plugins/prevel-3d-viewer/"
+msgstr "https://getprevel.com/plugins/prevel-3d-viewer/"
+
+#. Description of the plugin
+#: prevel-3d-viewer.php:5
+msgid "Show interactive 3D models (GLB, GLTF, STL, OBJ, FBX) on pages, posts and WooCommerce products with a shortcode, a block or an automatic product gallery placement."
+msgstr "Affichez des modèles 3D interactifs (GLB, GLTF, STL, OBJ, FBX) sur les pages, les articles et les produits WooCommerce avec un code court, un bloc ou un placement automatique dans la galerie produit."
+
+#. Author of the plugin
+#: prevel-3d-viewer.php:11
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-3d-viewer.php:12
+msgid "https://getprevel.com"
+msgstr "https://getprevel.com"
+
+#: includes/class-pr3d-admin.php:80
+#: assets/js/block/index.js:115
+msgid "3D Viewer"
+msgstr "Visionneuse 3D"
+
+#: includes/class-pr3d-admin.php:145
+msgid "Choose a 3D model"
+msgstr "Choisir un modèle 3D"
+
+#: includes/class-pr3d-admin.php:146
+msgid "Choose a poster image"
+msgstr "Choisir une image de couverture"
+
+#: includes/class-pr3d-admin.php:147
+msgid "Use this file"
+msgstr "Utiliser ce fichier"
+
+#: includes/class-pr3d-admin.php:148
+msgid "This file is not one of the enabled 3D formats."
+msgstr "Ce fichier n’est dans aucun des formats 3D activés."
+
+#: includes/class-pr3d-admin.php:161
+#: includes/class-pr3d-admin.php:333
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-pr3d-admin.php:163
+#: includes/class-pr3d-admin.php:961
+msgid "Get Pro"
+msgstr "Obtenir Pro"
+
+#: includes/class-pr3d-admin.php:179
+#: includes/class-pr3d-admin.php:358
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/class-pr3d-admin.php:180
+#: includes/class-pr3d-admin.php:360
+msgid "Support"
+msgstr "Support"
+
+#: includes/class-pr3d-admin.php:212
+#: includes/class-pr3d-admin.php:234
+#: includes/class-pr3d-meta-box.php:116
+msgid "You are not allowed to do this."
+msgstr "Vous n’avez pas l’autorisation de faire cela."
+
+#: includes/class-pr3d-admin.php:251
+msgid "Page expired"
+msgstr "Page expirée"
+
+#: includes/class-pr3d-admin.php:265
+msgid "This page has expired. Reload and try again."
+msgstr "Cette page a expiré. Rechargez-la et réessayez."
+
+#: includes/class-pr3d-admin.php:331
+msgid "Models"
+msgstr "Modèles"
+
+#: includes/class-pr3d-admin.php:332
+#: includes/class-pr3d-admin.php:443
+msgid "Add model"
+msgstr "Ajouter un modèle"
+
+#: includes/class-pr3d-admin.php:334
+#: includes/class-pr3d-admin.php:357
+msgid "Help"
+msgstr "Aide"
+
+#: includes/class-pr3d-admin.php:363
+msgid "Sections"
+msgstr "Sections"
+
+#: includes/class-pr3d-admin.php:376
+msgid "Part of the plugin was switched off after an error. Your site kept working. Turn on WP_DEBUG_LOG, or open WooCommerce > Status > Logs (source: prevel-3d-viewer), for details."
+msgstr "Une partie de l’extension a été désactivée après une erreur. Votre site a continué de fonctionner. Activez WP_DEBUG_LOG ou ouvrez WooCommerce > État > Journaux (source : prevel-3d-viewer) pour plus de détails."
+
+#: includes/class-pr3d-admin.php:380
+msgid "Mark as read"
+msgstr "Marquer comme lu"
+
+#: includes/class-pr3d-admin.php:452
+#: includes/class-pr3d-admin.php:534
+msgid "Your 3D models"
+msgstr "Vos modèles 3D"
+
+#: includes/class-pr3d-admin.php:454
+msgid "No models yet"
+msgstr "Aucun modèle pour l’instant"
+
+#: includes/class-pr3d-admin.php:455
+msgid "Add a model here, or open any post, page or product and use the 3D Model box below the editor."
+msgstr "Ajoutez un modèle ici, ou ouvrez un article, une page ou un produit et utilisez la boîte « Modèle 3D » sous l’éditeur."
+
+#: includes/class-pr3d-admin.php:468
+msgid "Search models"
+msgstr "Rechercher des modèles"
+
+#: includes/class-pr3d-admin.php:469
+msgid "Search by title"
+msgstr "Rechercher par titre"
+
+#: includes/class-pr3d-admin.php:472
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/class-pr3d-admin.php:489
+msgid "(no title)"
+msgstr "(sans titre)"
+
+#: includes/class-pr3d-admin.php:490
+msgid "Published"
+msgstr "Publié"
+
+#: includes/class-pr3d-admin.php:504
+#: includes/class-pr3d-admin.php:591
+msgid "Title"
+msgstr "Titre"
+
+#: includes/class-pr3d-admin.php:505
+msgid "Type"
+msgstr "Type"
+
+#: includes/class-pr3d-admin.php:506
+msgid "Format"
+msgstr "Format"
+
+#: includes/class-pr3d-admin.php:507
+msgid "Shortcode"
+msgstr "Code court"
+
+#: includes/class-pr3d-admin.php:508
+msgid "Product page"
+msgstr "Page produit"
+
+#: includes/class-pr3d-admin.php:509
+msgid "Status"
+msgstr "État"
+
+#: includes/class-pr3d-admin.php:511
+msgid "No models match your search."
+msgstr "Aucun modèle ne correspond à votre recherche."
+
+#: includes/class-pr3d-admin.php:524
+msgid "Previous"
+msgstr "Précédent"
+
+#: includes/class-pr3d-admin.php:525
+msgid "Next"
+msgstr "Suivant"
+
+#: includes/class-pr3d-admin.php:528
+msgid "Pages"
+msgstr "Pages"
+
+#. translators: %s: number of models.
+#: includes/class-pr3d-admin.php:537
+#, php-format
+msgid "%s post, page or product has a 3D model."
+msgid_plural "%s posts, pages or products have a 3D model."
+msgstr[0] "%s article, page ou produit possède un modèle 3D."
+msgstr[1] "%s articles, pages ou produits possèdent un modèle 3D."
+
+#: includes/class-pr3d-admin.php:567
+msgid "Not shown automatically"
+msgstr "Non affiché automatiquement"
+
+#: includes/class-pr3d-admin.php:568
+msgid "Above the product images"
+msgstr "Au-dessus des images du produit"
+
+#: includes/class-pr3d-admin.php:569
+msgid "Below the product summary"
+msgstr "Sous le résumé du produit"
+
+#: includes/class-pr3d-admin.php:570
+msgid "Instead of the product images"
+msgstr "À la place des images du produit"
+
+#: includes/class-pr3d-admin.php:583
+msgid "Choose a model file in one of the enabled formats."
+msgstr "Choisissez un fichier de modèle dans l’un des formats activés."
+
+#: includes/class-pr3d-admin.php:585
+msgid "The draft could not be created. Please try again."
+msgstr "Le brouillon n’a pas pu être créé. Veuillez réessayer."
+
+#: includes/class-pr3d-admin.php:593
+msgid "Leave empty to use the file name."
+msgstr "Laissez vide pour utiliser le nom du fichier."
+
+#: includes/class-pr3d-admin.php:597
+#: includes/class-pr3d-meta-box.php:135
+msgid "Model file"
+msgstr "Fichier du modèle"
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-admin.php:601
+#, php-format
+msgid "Upload or choose a file from the media library, or paste a link. Enabled formats: %s."
+msgstr "Téléversez ou choisissez un fichier dans la médiathèque, ou collez un lien. Formats activés : %s."
+
+#: includes/class-pr3d-admin.php:607
+msgid "Create as"
+msgstr "Créer en tant que"
+
+#: includes/class-pr3d-admin.php:611
+msgid "Page"
+msgstr "Page"
+
+#: includes/class-pr3d-admin.php:612
+msgid "Post"
+msgstr "Article"
+
+#: includes/class-pr3d-admin.php:617
+msgid "A draft is created with the viewer in it and opens in the editor. Products get their model in the product editor."
+msgstr "Un brouillon contenant la visionneuse est créé et s’ouvre dans l’éditeur. Les produits reçoivent leur modèle dans l’éditeur de produit."
+
+#: includes/class-pr3d-admin.php:626
+msgid "Add a 3D model"
+msgstr "Ajouter un modèle 3D"
+
+#: includes/class-pr3d-admin.php:627
+msgid "Every model lives on a post, page or product, so it can be shown with the block, the shortcode or on the product page."
+msgstr "Chaque modèle appartient à un article, une page ou un produit : il peut donc être affiché avec le bloc, le code court ou sur la page produit."
+
+#: includes/class-pr3d-admin.php:631
+msgid "Create draft"
+msgstr "Créer un brouillon"
+
+#: includes/class-pr3d-admin.php:664
+#: includes/class-pr3d-meta-box.php:138
+#: assets/js/block/index.js:58
+#: assets/js/block/index.js:117
+msgid "Choose file"
+msgstr "Choisir un fichier"
+
+#: includes/class-pr3d-admin.php:709
+#: includes/class-pr3d-meta-box.php:169
+#: assets/js/block/index.js:60
+msgid "Height"
+msgstr "Hauteur"
+
+#: includes/class-pr3d-admin.php:709
+msgid "For example 500px, 60vh or 400. A post or block can set its own."
+msgstr "Par exemple 500px, 60vh ou 400. Une publication ou un bloc peut définir sa propre valeur."
+
+#: includes/class-pr3d-admin.php:710
+#: includes/class-pr3d-meta-box.php:177
+#: assets/js/block/index.js:68
+msgid "Background colour"
+msgstr "Couleur d’arrière-plan"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Model colour"
+msgstr "Couleur du modèle"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Used for STL and OBJ files, which carry no colour of their own."
+msgstr "Utilisée pour les fichiers STL et OBJ, qui n’ont aucune couleur propre."
+
+#: includes/class-pr3d-admin.php:712
+msgid "Loading bar colour"
+msgstr "Couleur de la barre de chargement"
+
+#: includes/class-pr3d-admin.php:714
+msgid "Buttons"
+msgstr "Boutons"
+
+#: includes/class-pr3d-admin.php:718
+msgid "Bottom right"
+msgstr "En bas à droite"
+
+#: includes/class-pr3d-admin.php:719
+msgid "Bottom left"
+msgstr "En bas à gauche"
+
+#: includes/class-pr3d-admin.php:727
+#: templates/viewer.php:60
+msgid "Fullscreen"
+msgstr "Plein écran"
+
+#: includes/class-pr3d-admin.php:727
+msgid "Show the fullscreen button"
+msgstr "Afficher le bouton plein écran"
+
+#: includes/class-pr3d-admin.php:728
+#: assets/js/block/index.js:78
+msgid "Auto-rotate"
+msgstr "Rotation automatique"
+
+#: includes/class-pr3d-admin.php:728
+msgid "Turn models slowly until the visitor touches them"
+msgstr "Faire tourner lentement les modèles jusqu’à ce que le visiteur les touche"
+
+#: includes/class-pr3d-admin.php:729
+#: assets/js/block/index.js:86
+msgid "Rotation speed"
+msgstr "Vitesse de rotation"
+
+#: includes/class-pr3d-admin.php:729
+msgid "1 is slow, 10 is fast."
+msgstr "1 est lent, 10 est rapide."
+
+#: includes/class-pr3d-admin.php:730
+msgid "Lazy loading"
+msgstr "Chargement différé"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Load a model only when it scrolls into view"
+msgstr "Charger un modèle uniquement lorsque le défilement le rend visible"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Keeps pages fast when the viewer is further down."
+msgstr "Garde les pages rapides lorsque la visionneuse se trouve plus bas."
+
+#: includes/class-pr3d-admin.php:732
+msgid "Corner radius"
+msgstr "Arrondi des angles"
+
+#: includes/class-pr3d-admin.php:732
+msgid "For example 8px. Use 0 for square corners."
+msgstr "Par exemple 8px. Utilisez 0 pour des angles droits."
+
+#: includes/class-pr3d-admin.php:733
+msgid "Border width"
+msgstr "Épaisseur de la bordure"
+
+#: includes/class-pr3d-admin.php:733
+msgid "Use 0 for no border."
+msgstr "Utilisez 0 pour aucune bordure."
+
+#: includes/class-pr3d-admin.php:734
+msgid "Border colour"
+msgstr "Couleur de la bordure"
+
+#: includes/class-pr3d-admin.php:736
+msgid "Shadow"
+msgstr "Ombre"
+
+#: includes/class-pr3d-admin.php:740
+msgid "None"
+msgstr "Aucune"
+
+#: includes/class-pr3d-admin.php:741
+msgid "Light"
+msgstr "Légère"
+
+#: includes/class-pr3d-admin.php:742
+msgid "Medium"
+msgstr "Moyenne"
+
+#: includes/class-pr3d-admin.php:743
+msgid "Strong"
+msgstr "Forte"
+
+#: includes/class-pr3d-admin.php:744
+msgid "Custom"
+msgstr "Personnalisée"
+
+#: includes/class-pr3d-admin.php:752
+msgid "Custom shadow"
+msgstr "Ombre personnalisée"
+
+#: includes/class-pr3d-admin.php:752
+msgid "A CSS box-shadow value, used when Shadow is Custom."
+msgstr "Une valeur CSS box-shadow, utilisée lorsque l’ombre est « Personnalisée »."
+
+#: includes/class-pr3d-admin.php:755
+msgid "Front right, from above"
+msgstr "Devant à droite, depuis le haut"
+
+#: includes/class-pr3d-admin.php:756
+msgid "Front left, from above"
+msgstr "Devant à gauche, depuis le haut"
+
+#: includes/class-pr3d-admin.php:757
+msgid "Top"
+msgstr "Dessus"
+
+#: includes/class-pr3d-admin.php:758
+msgid "Front"
+msgstr "Devant"
+
+#: includes/class-pr3d-admin.php:759
+msgid "Left"
+msgstr "Gauche"
+
+#: includes/class-pr3d-admin.php:760
+msgid "Right"
+msgstr "Droite"
+
+#: includes/class-pr3d-admin.php:761
+msgid "Back"
+msgstr "Arrière"
+
+#: includes/class-pr3d-admin.php:762
+msgid "Bottom"
+msgstr "Dessous"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Light from"
+msgstr "Lumière depuis"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Choose up to three. The first one casts the ground shadow."
+msgstr "Choisissez-en jusqu’à trois. La première projette l’ombre au sol."
+
+#: includes/class-pr3d-admin.php:772
+msgid "Light colour"
+msgstr "Couleur de la lumière"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Room light"
+msgstr "Lumière ambiante"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Soft light from every side, 0 to 2."
+msgstr "Lumière douce de tous les côtés, de 0 à 2."
+
+#: includes/class-pr3d-admin.php:774
+msgid "Main light"
+msgstr "Lumière principale"
+
+#: includes/class-pr3d-admin.php:774
+msgid "Light from the chosen directions, 0 to 2."
+msgstr "Lumière provenant des directions choisies, de 0 à 2."
+
+#: includes/class-pr3d-admin.php:775
+msgid "Ground shadow"
+msgstr "Ombre au sol"
+
+#: includes/class-pr3d-admin.php:775
+msgid "Show a soft shadow under the model"
+msgstr "Afficher une ombre douce sous le modèle"
+
+#: includes/class-pr3d-admin.php:776
+msgid "Shadow strength"
+msgstr "Intensité de l’ombre"
+
+#: includes/class-pr3d-admin.php:776
+msgid "0 is invisible, 1 is black."
+msgstr "0 est invisible, 1 est noir."
+
+#: includes/class-pr3d-admin.php:785
+msgid "Allowed formats"
+msgstr "Formats autorisés"
+
+#: includes/class-pr3d-admin.php:785
+msgid "Only these can be uploaded and shown. Uploads are checked: the file content must match its extension."
+msgstr "Seuls ces formats peuvent être téléversés et affichés. Les téléversements sont vérifiés : le contenu du fichier doit correspondre à son extension."
+
+#: includes/class-pr3d-admin.php:787
+#: includes/class-pr3d-admin.php:904
+msgid "Largest upload"
+msgstr "Taille maximale de téléversement"
+
+#. translators: %s: upload limit of the server.
+#: includes/class-pr3d-admin.php:791
+#, php-format
+msgid "In MB, for 3D files. 0 means only the server limit applies (%s on this site). Large models load slowly on phones."
+msgstr "En Mo, pour les fichiers 3D. 0 signifie que seule la limite du serveur s’applique (%s sur ce site). Les gros modèles se chargent lentement sur les téléphones."
+
+#: includes/class-pr3d-admin.php:799
+msgid "Product pages"
+msgstr "Pages produit"
+
+#: includes/class-pr3d-admin.php:800
+msgid "Show the model on product pages automatically"
+msgstr "Afficher automatiquement le modèle sur les pages produit"
+
+#: includes/class-pr3d-admin.php:801
+msgid "Each product can still choose its own place, or none, in its 3D Model box."
+msgstr "Chaque produit peut toujours choisir son propre emplacement, ou aucun, dans sa boîte « Modèle 3D »."
+
+#: includes/class-pr3d-admin.php:801
+msgid "WooCommerce is not active. These settings apply once it is."
+msgstr "WooCommerce n’est pas actif. Ces réglages s’appliqueront dès qu’il le sera."
+
+#: includes/class-pr3d-admin.php:804
+msgid "Place"
+msgstr "Emplacement"
+
+#: includes/class-pr3d-admin.php:806
+msgid "Works with classic and block themes: the model is placed next to the product gallery."
+msgstr "Fonctionne avec les thèmes classiques et les thèmes basés sur des blocs : le modèle est placé à côté de la galerie du produit."
+
+#: includes/class-pr3d-admin.php:810
+msgid "Debug"
+msgstr "Débogage"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Write viewer details to the browser console"
+msgstr "Écrire les détails de la visionneuse dans la console du navigateur"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Turn on only while looking into a problem."
+msgstr "À activer uniquement pour examiner un problème."
+
+#: includes/class-pr3d-admin.php:811
+msgid "Uninstall"
+msgstr "Désinstallation"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Delete settings and model links when the plugin is deleted"
+msgstr "Supprimer les réglages et les liens des modèles lors de la suppression de l’extension"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Off by default. Model files in the media library are never deleted, and deactivating deletes nothing."
+msgstr "Désactivé par défaut. Les fichiers de modèle de la médiathèque ne sont jamais supprimés, et la désactivation ne supprime rien."
+
+#: includes/class-pr3d-admin.php:815
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Viewer"
+msgstr "Visionneuse"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Defaults for every viewer. A post, page, product or block can change height, colours and rotation."
+msgstr "Valeurs par défaut de toutes les visionneuses. Un article, une page, un produit ou un bloc peut modifier la hauteur, les couleurs et la rotation."
+
+#: includes/class-pr3d-admin.php:826
+msgid "Frame"
+msgstr "Cadre"
+
+#: includes/class-pr3d-admin.php:827
+msgid "Light and shadow"
+msgstr "Lumière et ombre"
+
+#: includes/class-pr3d-admin.php:828
+msgid "Files"
+msgstr "Fichiers"
+
+#: includes/class-pr3d-admin.php:829
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/class-pr3d-admin.php:830
+msgid "Troubleshooting and data"
+msgstr "Dépannage et données"
+
+#: includes/class-pr3d-admin.php:865
+msgid "Upload a GLB, glTF, STL, OBJ or FBX file to the media library. GLB is the best choice: one file, with colours and textures."
+msgstr "Téléversez un fichier GLB, glTF, STL, OBJ ou FBX dans la médiathèque. GLB est le meilleur choix : un seul fichier, avec couleurs et textures."
+
+#: includes/class-pr3d-admin.php:866
+msgid "Block editor: add the \"3D Viewer\" block and choose the file."
+msgstr "Éditeur de blocs : ajoutez le bloc « Visionneuse 3D » et choisissez le fichier."
+
+#: includes/class-pr3d-admin.php:867
+msgid "Any post, page or product: fill the 3D Model box below the editor, then place [prevel_3d_viewer] in the content. On products the model can appear on its own (see Settings > WooCommerce)."
+msgstr "Tout article, page ou produit : remplissez la boîte « Modèle 3D » sous l’éditeur, puis placez [prevel_3d_viewer] dans le contenu. Sur les produits, le modèle peut s’afficher de lui-même (voir Réglages > WooCommerce)."
+
+#: includes/class-pr3d-admin.php:868
+msgid "Anywhere else: [prevel_3d_viewer id=\"123\"] shows the model of post 123, [prevel_3d_viewer url=\"https://...\"] shows a file directly."
+msgstr "Partout ailleurs : [prevel_3d_viewer id=\"123\"] affiche le modèle de la publication 123, [prevel_3d_viewer url=\"https://...\"] affiche directement un fichier."
+
+#: includes/class-pr3d-admin.php:870
+msgid "Shortcode options: height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+msgstr "Options du code court : height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+
+#: includes/class-pr3d-admin.php:871
+msgid "A .gltf file that uses separate .bin or texture files needs them next to it under the same names. Upload a .glb instead to avoid this."
+msgstr "Un fichier .gltf qui utilise des fichiers .bin ou de texture séparés a besoin de ceux-ci à côté de lui, sous les mêmes noms. Téléversez plutôt un .glb pour éviter cela."
+
+#: includes/class-pr3d-admin.php:876
+msgid "Show a model"
+msgstr "Afficher un modèle"
+
+#: includes/class-pr3d-admin.php:885
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-pr3d-admin.php:891
+msgid "Too old"
+msgstr "Trop ancien"
+
+#: includes/class-pr3d-admin.php:906
+msgid "Small: ask your host to raise upload_max_filesize"
+msgstr "Faible : demandez à votre hébergeur d’augmenter upload_max_filesize"
+
+#: includes/class-pr3d-admin.php:913
+msgid "Compatibility"
+msgstr "Compatibilité"
+
+#: includes/class-pr3d-admin.php:914
+msgid "All checks passed"
+msgstr "Toutes les vérifications sont réussies"
+
+#: includes/class-pr3d-admin.php:914
+msgid "Needs attention"
+msgstr "Nécessite votre attention"
+
+#: includes/class-pr3d-admin.php:917
+msgid "Check"
+msgstr "Vérification"
+
+#: includes/class-pr3d-admin.php:918
+msgid "This site"
+msgstr "Ce site"
+
+#: includes/class-pr3d-admin.php:919
+msgid "Result"
+msgstr "Résultat"
+
+#: includes/class-pr3d-admin.php:931
+msgid "System report"
+msgstr "Rapport système"
+
+#: includes/class-pr3d-admin.php:932
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "Collez ceci dans votre demande de support. Rien n’est envoyé automatiquement."
+
+#: includes/class-pr3d-admin.php:935
+msgid "Copy report"
+msgstr "Copier le rapport"
+
+#: includes/class-pr3d-admin.php:939
+msgid "Copied"
+msgstr "Copié"
+
+#: includes/class-pr3d-admin.php:955
+msgid "Prevel 3D Viewer Pro"
+msgstr "Prevel 3D Viewer Pro"
+
+#: includes/class-pr3d-admin.php:956
+msgid "An optional add-on. Everything on this screen keeps working without it."
+msgstr "Un module facultatif. Tout ce qui se trouve sur cet écran continue de fonctionner sans lui."
+
+#: includes/class-pr3d-admin.php:957
+msgid "Pro adds a model gallery (several models in one viewer, switched with tabs) and a different model for each product variation."
+msgstr "Pro ajoute une galerie de modèles (plusieurs modèles dans une visionneuse, avec des onglets) et un modèle différent pour chaque variation de produit."
+
+#: includes/class-pr3d-admin.php:958
+msgid "See all Pro features"
+msgstr "Voir toutes les fonctionnalités Pro"
+
+#: includes/class-pr3d-frontend.php:136
+msgid "The 3D model could not be loaded."
+msgstr "Le modèle 3D n’a pas pu être chargé."
+
+#: includes/class-pr3d-frontend.php:137
+msgid "No 3D model is set."
+msgstr "Aucun modèle 3D n’est défini."
+
+#: includes/class-pr3d-frontend.php:138
+msgid "This 3D file format is not supported."
+msgstr "Ce format de fichier 3D n’est pas pris en charge."
+
+#: includes/class-pr3d-frontend.php:139
+msgid "Your browser cannot show 3D content (it needs WebGL 2)."
+msgstr "Votre navigateur ne peut pas afficher de contenu 3D (WebGL 2 est nécessaire)."
+
+#: includes/class-pr3d-frontend.php:140
+msgid "The 3D viewer did not start. Please reload the page."
+msgstr "La visionneuse 3D n’a pas démarré. Veuillez recharger la page."
+
+#. translators: %s: model file name.
+#: includes/class-pr3d-frontend.php:221
+#, php-format
+msgid "3D model: %s. The interactive viewer shows on the published page."
+msgstr "Modèle 3D : %s. La visionneuse interactive s’affiche sur la page publiée."
+
+#: includes/class-pr3d-frontend.php:223
+msgid "Choose a GLB, glTF, STL, OBJ or FBX file in the block settings."
+msgstr "Choisissez un fichier GLB, glTF, STL, OBJ ou FBX dans les réglages du bloc."
+
+#: includes/class-pr3d-meta-box.php:35
+msgid "3D Model"
+msgstr "Modèle 3D"
+
+#: includes/class-pr3d-meta-box.php:103
+msgid "The 3D model settings were not saved."
+msgstr "Les réglages du modèle 3D n’ont pas été enregistrés."
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-meta-box.php:145
+#, php-format
+msgid "Enabled formats: %s. Show it with the [prevel_3d_viewer] shortcode or the 3D Viewer block."
+msgstr "Formats activés : %s. Affichez-le avec le code court [prevel_3d_viewer] ou le bloc Visionneuse 3D."
+
+#: includes/class-pr3d-meta-box.php:155
+msgid "On the product page"
+msgstr "Sur la page produit"
+
+#: includes/class-pr3d-meta-box.php:157
+msgid "Use the setting of the plugin"
+msgstr "Utiliser le réglage de l’extension"
+
+#: includes/class-pr3d-meta-box.php:166
+msgid "Display options"
+msgstr "Options d’affichage"
+
+#: includes/class-pr3d-meta-box.php:173
+msgid "Model colour (STL, OBJ)"
+msgstr "Couleur du modèle (STL, OBJ)"
+
+#: includes/class-pr3d-meta-box.php:181
+msgid "Auto-rotate this model"
+msgstr "Rotation automatique de ce modèle"
+
+#: includes/class-pr3d-meta-box.php:184
+msgid "Poster image"
+msgstr "Image de couverture"
+
+#: includes/class-pr3d-meta-box.php:187
+msgid "Choose image"
+msgstr "Choisir une image"
+
+#: includes/class-pr3d-meta-box.php:189
+msgid "Shown until the model has loaded."
+msgstr "Affichée jusqu’au chargement du modèle."
+
+#: includes/class-pr3d-meta-box.php:192
+msgid "Camera position"
+msgstr "Position de la caméra"
+
+#: includes/class-pr3d-meta-box.php:196
+msgid "Camera looks at"
+msgstr "Cible de la caméra"
+
+#: includes/class-pr3d-meta-box.php:200
+msgid "Empty fields use the plugin settings. Camera values are x,y,z; the model is scaled to 3 units, so 0,0,3.75 is straight in front."
+msgstr "Les champs vides utilisent les réglages de l’extension. Les valeurs de caméra sont x,y,z ; le modèle est redimensionné à 3 unités, donc 0,0,3.75 est juste devant."
+
+#. translators: 1: required PHP version, 2: required WordPress version.
+#: includes/class-pr3d-plugin.php:79
+#, php-format
+msgid "Prevel 3D Viewer is paused: it needs PHP %1$s and WordPress %2$s or newer."
+msgstr "Prevel 3D Viewer est en pause : il nécessite PHP %1$s et WordPress %2$s ou une version plus récente."
+
+#. translators: 1: file size, 2: size limit.
+#: includes/class-pr3d-upload.php:111
+#, php-format
+msgid "This 3D model is %1$s. The limit set in 3D Viewer settings is %2$s."
+msgstr "Ce modèle 3D pèse %1$s. La limite définie dans les réglages de la Visionneuse 3D est de %2$s."
+
+#: templates/viewer.php:18
+msgid "3D model viewer"
+msgstr "Visionneuse de modèles 3D"
+
+#: templates/viewer.php:25
+msgid "Loading 3D model..."
+msgstr "Chargement du modèle 3D…"
+
+#: templates/viewer.php:47
+msgid "Zoom in"
+msgstr "Zoom avant"
+
+#: templates/viewer.php:50
+msgid "Zoom out"
+msgstr "Zoom arrière"
+
+#: templates/viewer.php:55
+msgid "Reset view"
+msgstr "Réinitialiser la vue"
+
+#: assets/js/block/index.js:49
+msgid "3D model"
+msgstr "Modèle 3D"
+
+#: assets/js/block/index.js:51
+msgid "Model file URL"
+msgstr "URL du fichier du modèle"
+
+#: assets/js/block/index.js:56
+msgid "GLB, glTF, STL, OBJ or FBX."
+msgstr "GLB, glTF, STL, OBJ ou FBX."
+
+#: assets/js/block/index.js:65
+msgid "For example 500px or 60vh."
+msgstr "Par exemple 500px ou 60vh."
+
+#: assets/js/block/index.js:73
+msgid "A hex colour such as #f8f9fa."
+msgstr "Une couleur hexadécimale comme #f8f9fa."
+
+#: assets/js/block/index.js:76
+msgid "Viewer options"
+msgstr "Options de la visionneuse"
+
+#: assets/js/block/index.js:80
+msgid "Not set here: the plugin settings apply."
+msgstr "Non défini ici : les réglages de l’extension s’appliquent."
+
+#: assets/js/block/index.js:100
+msgid "Use the plugin settings"
+msgstr "Utiliser les réglages de l’extension"
+
+#: assets/js/block/index.js:102
+msgid "Fullscreen button"
+msgstr "Bouton plein écran"
+
+#: assets/js/block/index.js:116
+msgid "Upload a 3D model or choose one from the media library."
+msgstr "Téléversez un modèle 3D ou choisissez-en un dans la médiathèque."
+
+#: assets/js/block/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "Visionneuse 3D"
+
+#: assets/js/block/block.json
+msgctxt "block description"
+msgid "Show an interactive 3D model (GLB, glTF, STL, OBJ, FBX) that visitors can rotate and zoom."
+msgstr "Affichez un modèle 3D interactif (GLB, glTF, STL, OBJ, FBX) que les visiteurs peuvent faire pivoter et zoomer."
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "model"
+msgstr "modèle"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "glb"
+msgstr "glb"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "stl"
+msgstr "stl"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr "visionneuse"

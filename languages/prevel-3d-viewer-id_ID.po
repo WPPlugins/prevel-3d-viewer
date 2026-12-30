@@ -1,0 +1,877 @@
+# Copyright (C) 2026 Prevel
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-29 02:12+0300\n"
+"POT-Creation-Date: 2026-12-28T23:12:38+00:00\n"
+"Project-Id-Version: Prevel 3D Viewer 1.3.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/prevel-3d-viewer\n"
+"X-Domain: prevel-3d-viewer\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Language: id_ID\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: prevel-3d-viewer.php:3
+#: includes/class-pr3d-admin.php:79
+#: includes/class-pr3d-admin.php:355
+msgid "Prevel 3D Viewer"
+msgstr "Prevel 3D Viewer"
+
+#. Plugin URI of the plugin
+#: prevel-3d-viewer.php:4
+msgid "https://getprevel.com/plugins/prevel-3d-viewer/"
+msgstr "https://getprevel.com/plugins/prevel-3d-viewer/"
+
+#. Description of the plugin
+#: prevel-3d-viewer.php:5
+msgid "Show interactive 3D models (GLB, GLTF, STL, OBJ, FBX) on pages, posts and WooCommerce products with a shortcode, a block or an automatic product gallery placement."
+msgstr "Tampilkan model 3D interaktif (GLB, GLTF, STL, OBJ, FBX) di halaman, pos, dan produk WooCommerce dengan shortcode, blok, atau penempatan otomatis di galeri produk."
+
+#. Author of the plugin
+#: prevel-3d-viewer.php:11
+msgid "Prevel"
+msgstr "Prevel"
+
+#. Author URI of the plugin
+#: prevel-3d-viewer.php:12
+msgid "https://getprevel.com"
+msgstr "https://getprevel.com"
+
+#: includes/class-pr3d-admin.php:80
+#: assets/js/block/index.js:115
+msgid "3D Viewer"
+msgstr "Penampil 3D"
+
+#: includes/class-pr3d-admin.php:145
+msgid "Choose a 3D model"
+msgstr "Pilih model 3D"
+
+#: includes/class-pr3d-admin.php:146
+msgid "Choose a poster image"
+msgstr "Pilih gambar poster"
+
+#: includes/class-pr3d-admin.php:147
+msgid "Use this file"
+msgstr "Gunakan berkas ini"
+
+#: includes/class-pr3d-admin.php:148
+msgid "This file is not one of the enabled 3D formats."
+msgstr "Berkas ini bukan salah satu format 3D yang diaktifkan."
+
+#: includes/class-pr3d-admin.php:161
+#: includes/class-pr3d-admin.php:333
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: includes/class-pr3d-admin.php:163
+#: includes/class-pr3d-admin.php:961
+msgid "Get Pro"
+msgstr "Dapatkan Pro"
+
+#: includes/class-pr3d-admin.php:179
+#: includes/class-pr3d-admin.php:358
+msgid "Documentation"
+msgstr "Dokumentasi"
+
+#: includes/class-pr3d-admin.php:180
+#: includes/class-pr3d-admin.php:360
+msgid "Support"
+msgstr "Dukungan"
+
+#: includes/class-pr3d-admin.php:212
+#: includes/class-pr3d-admin.php:234
+#: includes/class-pr3d-meta-box.php:116
+msgid "You are not allowed to do this."
+msgstr "Anda tidak diperbolehkan melakukan ini."
+
+#: includes/class-pr3d-admin.php:251
+msgid "Page expired"
+msgstr "Halaman kedaluwarsa"
+
+#: includes/class-pr3d-admin.php:265
+msgid "This page has expired. Reload and try again."
+msgstr "Halaman ini sudah kedaluwarsa. Muat ulang lalu coba lagi."
+
+#: includes/class-pr3d-admin.php:331
+msgid "Models"
+msgstr "Model"
+
+#: includes/class-pr3d-admin.php:332
+#: includes/class-pr3d-admin.php:443
+msgid "Add model"
+msgstr "Tambah model"
+
+#: includes/class-pr3d-admin.php:334
+#: includes/class-pr3d-admin.php:357
+msgid "Help"
+msgstr "Bantuan"
+
+#: includes/class-pr3d-admin.php:363
+msgid "Sections"
+msgstr "Bagian"
+
+#: includes/class-pr3d-admin.php:376
+msgid "Part of the plugin was switched off after an error. Your site kept working. Turn on WP_DEBUG_LOG, or open WooCommerce > Status > Logs (source: prevel-3d-viewer), for details."
+msgstr "Sebagian plugin dinonaktifkan setelah terjadi eror. Situs Anda tetap berjalan. Aktifkan WP_DEBUG_LOG, atau buka WooCommerce > Status > Log (sumber: prevel-3d-viewer), untuk melihat detailnya."
+
+#: includes/class-pr3d-admin.php:380
+msgid "Mark as read"
+msgstr "Tandai sudah dibaca"
+
+#: includes/class-pr3d-admin.php:452
+#: includes/class-pr3d-admin.php:534
+msgid "Your 3D models"
+msgstr "Model 3D Anda"
+
+#: includes/class-pr3d-admin.php:454
+msgid "No models yet"
+msgstr "Belum ada model"
+
+#: includes/class-pr3d-admin.php:455
+msgid "Add a model here, or open any post, page or product and use the 3D Model box below the editor."
+msgstr "Tambahkan model di sini, atau buka pos, halaman, atau produk mana pun dan gunakan kotak Model 3D di bawah editor."
+
+#: includes/class-pr3d-admin.php:468
+msgid "Search models"
+msgstr "Cari model"
+
+#: includes/class-pr3d-admin.php:469
+msgid "Search by title"
+msgstr "Cari berdasarkan judul"
+
+#: includes/class-pr3d-admin.php:472
+msgid "Search"
+msgstr "Cari"
+
+#: includes/class-pr3d-admin.php:489
+msgid "(no title)"
+msgstr "(tanpa judul)"
+
+#: includes/class-pr3d-admin.php:490
+msgid "Published"
+msgstr "Dipublikasikan"
+
+#: includes/class-pr3d-admin.php:504
+#: includes/class-pr3d-admin.php:591
+msgid "Title"
+msgstr "Judul"
+
+#: includes/class-pr3d-admin.php:505
+msgid "Type"
+msgstr "Tipe"
+
+#: includes/class-pr3d-admin.php:506
+msgid "Format"
+msgstr "Format"
+
+#: includes/class-pr3d-admin.php:507
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-pr3d-admin.php:508
+msgid "Product page"
+msgstr "Halaman produk"
+
+#: includes/class-pr3d-admin.php:509
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-pr3d-admin.php:511
+msgid "No models match your search."
+msgstr "Tidak ada model yang sesuai dengan pencarian Anda."
+
+#: includes/class-pr3d-admin.php:524
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#: includes/class-pr3d-admin.php:525
+msgid "Next"
+msgstr "Selanjutnya"
+
+#: includes/class-pr3d-admin.php:528
+msgid "Pages"
+msgstr "Halaman"
+
+#. translators: %s: number of models.
+#: includes/class-pr3d-admin.php:537
+#, php-format
+msgid "%s post, page or product has a 3D model."
+msgid_plural "%s posts, pages or products have a 3D model."
+msgstr[0] "%s pos, halaman, atau produk memiliki model 3D."
+
+#: includes/class-pr3d-admin.php:567
+msgid "Not shown automatically"
+msgstr "Tidak ditampilkan otomatis"
+
+#: includes/class-pr3d-admin.php:568
+msgid "Above the product images"
+msgstr "Di atas gambar produk"
+
+#: includes/class-pr3d-admin.php:569
+msgid "Below the product summary"
+msgstr "Di bawah ringkasan produk"
+
+#: includes/class-pr3d-admin.php:570
+msgid "Instead of the product images"
+msgstr "Sebagai pengganti gambar produk"
+
+#: includes/class-pr3d-admin.php:583
+msgid "Choose a model file in one of the enabled formats."
+msgstr "Pilih berkas model dalam salah satu format yang diaktifkan."
+
+#: includes/class-pr3d-admin.php:585
+msgid "The draft could not be created. Please try again."
+msgstr "Konsep tidak dapat dibuat. Silakan coba lagi."
+
+#: includes/class-pr3d-admin.php:593
+msgid "Leave empty to use the file name."
+msgstr "Biarkan kosong untuk memakai nama berkas."
+
+#: includes/class-pr3d-admin.php:597
+#: includes/class-pr3d-meta-box.php:135
+msgid "Model file"
+msgstr "Berkas model"
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-admin.php:601
+#, php-format
+msgid "Upload or choose a file from the media library, or paste a link. Enabled formats: %s."
+msgstr "Unggah atau pilih berkas dari pustaka media, atau tempelkan tautan. Format yang diaktifkan: %s."
+
+#: includes/class-pr3d-admin.php:607
+msgid "Create as"
+msgstr "Buat sebagai"
+
+#: includes/class-pr3d-admin.php:611
+msgid "Page"
+msgstr "Halaman"
+
+#: includes/class-pr3d-admin.php:612
+msgid "Post"
+msgstr "Pos"
+
+#: includes/class-pr3d-admin.php:617
+msgid "A draft is created with the viewer in it and opens in the editor. Products get their model in the product editor."
+msgstr "Konsep berisi penampil akan dibuat dan dibuka di editor. Model untuk produk diatur di editor produk."
+
+#: includes/class-pr3d-admin.php:626
+msgid "Add a 3D model"
+msgstr "Tambah model 3D"
+
+#: includes/class-pr3d-admin.php:627
+msgid "Every model lives on a post, page or product, so it can be shown with the block, the shortcode or on the product page."
+msgstr "Setiap model berada di sebuah pos, halaman, atau produk, sehingga dapat ditampilkan dengan blok, shortcode, atau di halaman produk."
+
+#: includes/class-pr3d-admin.php:631
+msgid "Create draft"
+msgstr "Buat konsep"
+
+#: includes/class-pr3d-admin.php:664
+#: includes/class-pr3d-meta-box.php:138
+#: assets/js/block/index.js:58
+#: assets/js/block/index.js:117
+msgid "Choose file"
+msgstr "Pilih berkas"
+
+#: includes/class-pr3d-admin.php:709
+#: includes/class-pr3d-meta-box.php:169
+#: assets/js/block/index.js:60
+msgid "Height"
+msgstr "Tinggi"
+
+#: includes/class-pr3d-admin.php:709
+msgid "For example 500px, 60vh or 400. A post or block can set its own."
+msgstr "Misalnya 500px, 60vh, atau 400. Pos atau blok dapat mengatur nilainya sendiri."
+
+#: includes/class-pr3d-admin.php:710
+#: includes/class-pr3d-meta-box.php:177
+#: assets/js/block/index.js:68
+msgid "Background colour"
+msgstr "Warna latar belakang"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Model colour"
+msgstr "Warna model"
+
+#: includes/class-pr3d-admin.php:711
+msgid "Used for STL and OBJ files, which carry no colour of their own."
+msgstr "Digunakan untuk berkas STL dan OBJ, yang tidak membawa warna sendiri."
+
+#: includes/class-pr3d-admin.php:712
+msgid "Loading bar colour"
+msgstr "Warna bar pemuatan"
+
+#: includes/class-pr3d-admin.php:714
+msgid "Buttons"
+msgstr "Tombol"
+
+#: includes/class-pr3d-admin.php:718
+msgid "Bottom right"
+msgstr "Kanan bawah"
+
+#: includes/class-pr3d-admin.php:719
+msgid "Bottom left"
+msgstr "Kiri bawah"
+
+#: includes/class-pr3d-admin.php:727
+#: templates/viewer.php:60
+msgid "Fullscreen"
+msgstr "Layar penuh"
+
+#: includes/class-pr3d-admin.php:727
+msgid "Show the fullscreen button"
+msgstr "Tampilkan tombol layar penuh"
+
+#: includes/class-pr3d-admin.php:728
+#: assets/js/block/index.js:78
+msgid "Auto-rotate"
+msgstr "Putar otomatis"
+
+#: includes/class-pr3d-admin.php:728
+msgid "Turn models slowly until the visitor touches them"
+msgstr "Putar model perlahan sampai pengunjung menyentuhnya"
+
+#: includes/class-pr3d-admin.php:729
+#: assets/js/block/index.js:86
+msgid "Rotation speed"
+msgstr "Kecepatan putar"
+
+#: includes/class-pr3d-admin.php:729
+msgid "1 is slow, 10 is fast."
+msgstr "1 berarti lambat, 10 berarti cepat."
+
+#: includes/class-pr3d-admin.php:730
+msgid "Lazy loading"
+msgstr "Pemuatan lambat"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Load a model only when it scrolls into view"
+msgstr "Muat model hanya saat bergulir ke area tampilan"
+
+#: includes/class-pr3d-admin.php:730
+msgid "Keeps pages fast when the viewer is further down."
+msgstr "Menjaga halaman tetap cepat saat penampil berada lebih ke bawah."
+
+#: includes/class-pr3d-admin.php:732
+msgid "Corner radius"
+msgstr "Radius sudut"
+
+#: includes/class-pr3d-admin.php:732
+msgid "For example 8px. Use 0 for square corners."
+msgstr "Misalnya 8px. Gunakan 0 untuk sudut siku."
+
+#: includes/class-pr3d-admin.php:733
+msgid "Border width"
+msgstr "Ketebalan garis"
+
+#: includes/class-pr3d-admin.php:733
+msgid "Use 0 for no border."
+msgstr "Gunakan 0 untuk tanpa garis."
+
+#: includes/class-pr3d-admin.php:734
+msgid "Border colour"
+msgstr "Warna garis"
+
+#: includes/class-pr3d-admin.php:736
+msgid "Shadow"
+msgstr "Bayangan"
+
+#: includes/class-pr3d-admin.php:740
+msgid "None"
+msgstr "Nihil"
+
+#: includes/class-pr3d-admin.php:741
+msgid "Light"
+msgstr "Tipis"
+
+#: includes/class-pr3d-admin.php:742
+msgid "Medium"
+msgstr "Sedang"
+
+#: includes/class-pr3d-admin.php:743
+msgid "Strong"
+msgstr "Tebal"
+
+#: includes/class-pr3d-admin.php:744
+msgid "Custom"
+msgstr "Khusus"
+
+#: includes/class-pr3d-admin.php:752
+msgid "Custom shadow"
+msgstr "Bayangan khusus"
+
+#: includes/class-pr3d-admin.php:752
+msgid "A CSS box-shadow value, used when Shadow is Custom."
+msgstr "Nilai CSS box-shadow, digunakan saat Bayangan diatur ke Khusus."
+
+#: includes/class-pr3d-admin.php:755
+msgid "Front right, from above"
+msgstr "Depan kanan, dari atas"
+
+#: includes/class-pr3d-admin.php:756
+msgid "Front left, from above"
+msgstr "Depan kiri, dari atas"
+
+#: includes/class-pr3d-admin.php:757
+msgid "Top"
+msgstr "Atas"
+
+#: includes/class-pr3d-admin.php:758
+msgid "Front"
+msgstr "Depan"
+
+#: includes/class-pr3d-admin.php:759
+msgid "Left"
+msgstr "Kiri"
+
+#: includes/class-pr3d-admin.php:760
+msgid "Right"
+msgstr "Kanan"
+
+#: includes/class-pr3d-admin.php:761
+msgid "Back"
+msgstr "Belakang"
+
+#: includes/class-pr3d-admin.php:762
+msgid "Bottom"
+msgstr "Bawah"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Light from"
+msgstr "Arah cahaya"
+
+#: includes/class-pr3d-admin.php:771
+msgid "Choose up to three. The first one casts the ground shadow."
+msgstr "Pilih hingga tiga. Arah pertama menghasilkan bayangan di lantai."
+
+#: includes/class-pr3d-admin.php:772
+msgid "Light colour"
+msgstr "Warna cahaya"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Room light"
+msgstr "Cahaya ruangan"
+
+#: includes/class-pr3d-admin.php:773
+msgid "Soft light from every side, 0 to 2."
+msgstr "Cahaya lembut dari segala sisi, 0 sampai 2."
+
+#: includes/class-pr3d-admin.php:774
+msgid "Main light"
+msgstr "Cahaya utama"
+
+#: includes/class-pr3d-admin.php:774
+msgid "Light from the chosen directions, 0 to 2."
+msgstr "Cahaya dari arah yang dipilih, 0 sampai 2."
+
+#: includes/class-pr3d-admin.php:775
+msgid "Ground shadow"
+msgstr "Bayangan lantai"
+
+#: includes/class-pr3d-admin.php:775
+msgid "Show a soft shadow under the model"
+msgstr "Tampilkan bayangan lembut di bawah model"
+
+#: includes/class-pr3d-admin.php:776
+msgid "Shadow strength"
+msgstr "Kekuatan bayangan"
+
+#: includes/class-pr3d-admin.php:776
+msgid "0 is invisible, 1 is black."
+msgstr "0 berarti tidak terlihat, 1 berarti hitam."
+
+#: includes/class-pr3d-admin.php:785
+msgid "Allowed formats"
+msgstr "Format yang diizinkan"
+
+#: includes/class-pr3d-admin.php:785
+msgid "Only these can be uploaded and shown. Uploads are checked: the file content must match its extension."
+msgstr "Hanya format ini yang dapat diunggah dan ditampilkan. Unggahan diperiksa: konten berkas harus sesuai dengan ekstensinya."
+
+#: includes/class-pr3d-admin.php:787
+#: includes/class-pr3d-admin.php:904
+msgid "Largest upload"
+msgstr "Unggahan terbesar"
+
+#. translators: %s: upload limit of the server.
+#: includes/class-pr3d-admin.php:791
+#, php-format
+msgid "In MB, for 3D files. 0 means only the server limit applies (%s on this site). Large models load slowly on phones."
+msgstr "Dalam MB, untuk berkas 3D. 0 berarti hanya batas server yang berlaku (%s di situs ini). Model berukuran besar dimuat lambat di ponsel."
+
+#: includes/class-pr3d-admin.php:799
+msgid "Product pages"
+msgstr "Halaman produk"
+
+#: includes/class-pr3d-admin.php:800
+msgid "Show the model on product pages automatically"
+msgstr "Tampilkan model di halaman produk secara otomatis"
+
+#: includes/class-pr3d-admin.php:801
+msgid "Each product can still choose its own place, or none, in its 3D Model box."
+msgstr "Setiap produk tetap dapat memilih tempatnya sendiri, atau tidak sama sekali, di kotak Model 3D miliknya."
+
+#: includes/class-pr3d-admin.php:801
+msgid "WooCommerce is not active. These settings apply once it is."
+msgstr "WooCommerce tidak aktif. Pengaturan ini berlaku setelah WooCommerce aktif."
+
+#: includes/class-pr3d-admin.php:804
+msgid "Place"
+msgstr "Tempat"
+
+#: includes/class-pr3d-admin.php:806
+msgid "Works with classic and block themes: the model is placed next to the product gallery."
+msgstr "Berfungsi dengan tema klasik dan tema blok: model ditempatkan di samping galeri produk."
+
+#: includes/class-pr3d-admin.php:810
+msgid "Debug"
+msgstr "Debug"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Write viewer details to the browser console"
+msgstr "Tulis detail penampil ke konsol browser"
+
+#: includes/class-pr3d-admin.php:810
+msgid "Turn on only while looking into a problem."
+msgstr "Aktifkan hanya saat sedang menyelidiki kendala."
+
+#: includes/class-pr3d-admin.php:811
+msgid "Uninstall"
+msgstr "Copot pemasangan"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Delete settings and model links when the plugin is deleted"
+msgstr "Hapus pengaturan dan tautan model saat plugin dihapus"
+
+#: includes/class-pr3d-admin.php:811
+msgid "Off by default. Model files in the media library are never deleted, and deactivating deletes nothing."
+msgstr "Nonaktif secara otomatis. Berkas model di pustaka media tidak pernah dihapus, dan menonaktifkan plugin tidak menghapus apa pun."
+
+#: includes/class-pr3d-admin.php:815
+msgid "Save changes"
+msgstr "Simpan perubahan"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Viewer"
+msgstr "Penampil"
+
+#: includes/class-pr3d-admin.php:825
+msgid "Defaults for every viewer. A post, page, product or block can change height, colours and rotation."
+msgstr "Standar untuk setiap penampil. Pos, halaman, produk, atau blok dapat mengubah tinggi, warna, dan putaran."
+
+#: includes/class-pr3d-admin.php:826
+msgid "Frame"
+msgstr "Bingkai"
+
+#: includes/class-pr3d-admin.php:827
+msgid "Light and shadow"
+msgstr "Cahaya dan bayangan"
+
+#: includes/class-pr3d-admin.php:828
+msgid "Files"
+msgstr "Berkas"
+
+#: includes/class-pr3d-admin.php:829
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: includes/class-pr3d-admin.php:830
+msgid "Troubleshooting and data"
+msgstr "Pemecahan masalah dan data"
+
+#: includes/class-pr3d-admin.php:865
+msgid "Upload a GLB, glTF, STL, OBJ or FBX file to the media library. GLB is the best choice: one file, with colours and textures."
+msgstr "Unggah berkas GLB, glTF, STL, OBJ, atau FBX ke pustaka media. GLB adalah pilihan terbaik: satu berkas, lengkap dengan warna dan tekstur."
+
+#: includes/class-pr3d-admin.php:866
+msgid "Block editor: add the \"3D Viewer\" block and choose the file."
+msgstr "Editor blok: tambahkan blok \"Penampil 3D\" lalu pilih berkasnya."
+
+#: includes/class-pr3d-admin.php:867
+msgid "Any post, page or product: fill the 3D Model box below the editor, then place [prevel_3d_viewer] in the content. On products the model can appear on its own (see Settings > WooCommerce)."
+msgstr "Pos, halaman, atau produk apa pun: isi kotak Model 3D di bawah editor, lalu letakkan [prevel_3d_viewer] di konten. Pada produk, model dapat tampil dengan sendirinya (lihat Pengaturan > WooCommerce)."
+
+#: includes/class-pr3d-admin.php:868
+msgid "Anywhere else: [prevel_3d_viewer id=\"123\"] shows the model of post 123, [prevel_3d_viewer url=\"https://...\"] shows a file directly."
+msgstr "Di tempat lain: [prevel_3d_viewer id=\"123\"] menampilkan model dari pos 123, [prevel_3d_viewer url=\"https://...\"] menampilkan berkas secara langsung."
+
+#: includes/class-pr3d-admin.php:870
+msgid "Shortcode options: height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+msgstr "Pilihan shortcode: height, width, background, color, autorotate, autorotate_speed, fullscreen, zoom, pan, lazy, poster, camera_position, camera_target, controls_position."
+
+#: includes/class-pr3d-admin.php:871
+msgid "A .gltf file that uses separate .bin or texture files needs them next to it under the same names. Upload a .glb instead to avoid this."
+msgstr "Berkas .gltf yang memakai berkas .bin atau tekstur terpisah membutuhkan berkas tersebut di sebelahnya dengan nama yang sama. Unggah berkas .glb sebagai gantinya untuk menghindari hal ini."
+
+#: includes/class-pr3d-admin.php:876
+msgid "Show a model"
+msgstr "Tampilkan model"
+
+#: includes/class-pr3d-admin.php:885
+msgid "OK"
+msgstr "OK"
+
+#: includes/class-pr3d-admin.php:891
+msgid "Too old"
+msgstr "Terlalu lama"
+
+#: includes/class-pr3d-admin.php:906
+msgid "Small: ask your host to raise upload_max_filesize"
+msgstr "Kecil: minta penyedia hosting Anda menaikkan upload_max_filesize"
+
+#: includes/class-pr3d-admin.php:913
+msgid "Compatibility"
+msgstr "Kompatibilitas"
+
+#: includes/class-pr3d-admin.php:914
+msgid "All checks passed"
+msgstr "Semua pemeriksaan lolos"
+
+#: includes/class-pr3d-admin.php:914
+msgid "Needs attention"
+msgstr "Perlu perhatian"
+
+#: includes/class-pr3d-admin.php:917
+msgid "Check"
+msgstr "Pemeriksaan"
+
+#: includes/class-pr3d-admin.php:918
+msgid "This site"
+msgstr "Situs ini"
+
+#: includes/class-pr3d-admin.php:919
+msgid "Result"
+msgstr "Hasil"
+
+#: includes/class-pr3d-admin.php:931
+msgid "System report"
+msgstr "Laporan sistem"
+
+#: includes/class-pr3d-admin.php:932
+msgid "Paste this into your support request. Nothing is sent automatically."
+msgstr "Tempelkan ini ke permintaan dukungan Anda. Tidak ada yang dikirim secara otomatis."
+
+#: includes/class-pr3d-admin.php:935
+msgid "Copy report"
+msgstr "Salin laporan"
+
+#: includes/class-pr3d-admin.php:939
+msgid "Copied"
+msgstr "Disalin"
+
+#: includes/class-pr3d-admin.php:955
+msgid "Prevel 3D Viewer Pro"
+msgstr "Prevel 3D Viewer Pro"
+
+#: includes/class-pr3d-admin.php:956
+msgid "An optional add-on. Everything on this screen keeps working without it."
+msgstr "Ekstensi opsional. Semua yang ada di layar ini tetap berfungsi tanpanya."
+
+#: includes/class-pr3d-admin.php:957
+msgid "Pro adds a model gallery (several models in one viewer, switched with tabs) and a different model for each product variation."
+msgstr "Pro menambahkan galeri model (beberapa model dalam satu penampil, berpindah dengan tabulasi) dan model berbeda untuk setiap variasi produk."
+
+#: includes/class-pr3d-admin.php:958
+msgid "See all Pro features"
+msgstr "Lihat semua fitur Pro"
+
+#: includes/class-pr3d-frontend.php:136
+msgid "The 3D model could not be loaded."
+msgstr "Model 3D tidak dapat dimuat."
+
+#: includes/class-pr3d-frontend.php:137
+msgid "No 3D model is set."
+msgstr "Belum ada model 3D yang diatur."
+
+#: includes/class-pr3d-frontend.php:138
+msgid "This 3D file format is not supported."
+msgstr "Format berkas 3D ini tidak didukung."
+
+#: includes/class-pr3d-frontend.php:139
+msgid "Your browser cannot show 3D content (it needs WebGL 2)."
+msgstr "Browser Anda tidak dapat menampilkan konten 3D (diperlukan WebGL 2)."
+
+#: includes/class-pr3d-frontend.php:140
+msgid "The 3D viewer did not start. Please reload the page."
+msgstr "Penampil 3D tidak dapat dimulai. Silakan muat ulang halaman."
+
+#. translators: %s: model file name.
+#: includes/class-pr3d-frontend.php:221
+#, php-format
+msgid "3D model: %s. The interactive viewer shows on the published page."
+msgstr "Model 3D: %s. Penampil interaktif tampil di halaman yang dipublikasikan."
+
+#: includes/class-pr3d-frontend.php:223
+msgid "Choose a GLB, glTF, STL, OBJ or FBX file in the block settings."
+msgstr "Pilih berkas GLB, glTF, STL, OBJ, atau FBX di pengaturan blok."
+
+#: includes/class-pr3d-meta-box.php:35
+msgid "3D Model"
+msgstr "Model 3D"
+
+#: includes/class-pr3d-meta-box.php:103
+msgid "The 3D model settings were not saved."
+msgstr "Pengaturan model 3D tidak disimpan."
+
+#. translators: %s: list of file formats.
+#: includes/class-pr3d-meta-box.php:145
+#, php-format
+msgid "Enabled formats: %s. Show it with the [prevel_3d_viewer] shortcode or the 3D Viewer block."
+msgstr "Format yang diaktifkan: %s. Tampilkan dengan shortcode [prevel_3d_viewer] atau blok Penampil 3D."
+
+#: includes/class-pr3d-meta-box.php:155
+msgid "On the product page"
+msgstr "Di halaman produk"
+
+#: includes/class-pr3d-meta-box.php:157
+msgid "Use the setting of the plugin"
+msgstr "Gunakan pengaturan plugin"
+
+#: includes/class-pr3d-meta-box.php:166
+msgid "Display options"
+msgstr "Pilihan tampilan"
+
+#: includes/class-pr3d-meta-box.php:173
+msgid "Model colour (STL, OBJ)"
+msgstr "Warna model (STL, OBJ)"
+
+#: includes/class-pr3d-meta-box.php:181
+msgid "Auto-rotate this model"
+msgstr "Putar model ini secara otomatis"
+
+#: includes/class-pr3d-meta-box.php:184
+msgid "Poster image"
+msgstr "Gambar poster"
+
+#: includes/class-pr3d-meta-box.php:187
+msgid "Choose image"
+msgstr "Pilih gambar"
+
+#: includes/class-pr3d-meta-box.php:189
+msgid "Shown until the model has loaded."
+msgstr "Ditampilkan sampai model selesai dimuat."
+
+#: includes/class-pr3d-meta-box.php:192
+msgid "Camera position"
+msgstr "Posisi kamera"
+
+#: includes/class-pr3d-meta-box.php:196
+msgid "Camera looks at"
+msgstr "Arah pandang kamera"
+
+#: includes/class-pr3d-meta-box.php:200
+msgid "Empty fields use the plugin settings. Camera values are x,y,z; the model is scaled to 3 units, so 0,0,3.75 is straight in front."
+msgstr "Bidang yang kosong memakai pengaturan plugin. Nilai kamera berbentuk x,y,z; model diskalakan menjadi 3 unit, jadi 0,0,3.75 berarti tepat di depan."
+
+#. translators: 1: required PHP version, 2: required WordPress version.
+#: includes/class-pr3d-plugin.php:79
+#, php-format
+msgid "Prevel 3D Viewer is paused: it needs PHP %1$s and WordPress %2$s or newer."
+msgstr "Prevel 3D Viewer dijeda: plugin ini membutuhkan PHP %1$s dan WordPress %2$s atau yang lebih baru."
+
+#. translators: 1: file size, 2: size limit.
+#: includes/class-pr3d-upload.php:111
+#, php-format
+msgid "This 3D model is %1$s. The limit set in 3D Viewer settings is %2$s."
+msgstr "Ukuran model 3D ini %1$s. Batas yang diatur di pengaturan Penampil 3D adalah %2$s."
+
+#: templates/viewer.php:18
+msgid "3D model viewer"
+msgstr "Penampil model 3D"
+
+#: templates/viewer.php:25
+msgid "Loading 3D model..."
+msgstr "Memuat model 3D..."
+
+#: templates/viewer.php:47
+msgid "Zoom in"
+msgstr "Perbesar"
+
+#: templates/viewer.php:50
+msgid "Zoom out"
+msgstr "Perkecil"
+
+#: templates/viewer.php:55
+msgid "Reset view"
+msgstr "Atur ulang tampilan"
+
+#: assets/js/block/index.js:49
+msgid "3D model"
+msgstr "Model 3D"
+
+#: assets/js/block/index.js:51
+msgid "Model file URL"
+msgstr "URL berkas model"
+
+#: assets/js/block/index.js:56
+msgid "GLB, glTF, STL, OBJ or FBX."
+msgstr "GLB, glTF, STL, OBJ, atau FBX."
+
+#: assets/js/block/index.js:65
+msgid "For example 500px or 60vh."
+msgstr "Misalnya 500px atau 60vh."
+
+#: assets/js/block/index.js:73
+msgid "A hex colour such as #f8f9fa."
+msgstr "Warna hex seperti #f8f9fa."
+
+#: assets/js/block/index.js:76
+msgid "Viewer options"
+msgstr "Pilihan penampil"
+
+#: assets/js/block/index.js:80
+msgid "Not set here: the plugin settings apply."
+msgstr "Tidak diatur di sini: pengaturan plugin yang berlaku."
+
+#: assets/js/block/index.js:100
+msgid "Use the plugin settings"
+msgstr "Gunakan pengaturan plugin"
+
+#: assets/js/block/index.js:102
+msgid "Fullscreen button"
+msgstr "Tombol layar penuh"
+
+#: assets/js/block/index.js:116
+msgid "Upload a 3D model or choose one from the media library."
+msgstr "Unggah model 3D atau pilih dari pustaka media."
+
+#: assets/js/block/block.json
+msgctxt "block title"
+msgid "3D Viewer"
+msgstr "Penampil 3D"
+
+#: assets/js/block/block.json
+msgctxt "block description"
+msgid "Show an interactive 3D model (GLB, glTF, STL, OBJ, FBX) that visitors can rotate and zoom."
+msgstr "Tampilkan model 3D interaktif (GLB, glTF, STL, OBJ, FBX) yang dapat diputar dan diperbesar oleh pengunjung."
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "3d"
+msgstr "3d"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "model"
+msgstr "model"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "glb"
+msgstr "glb"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "stl"
+msgstr "stl"
+
+#: assets/js/block/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr "penampil"
